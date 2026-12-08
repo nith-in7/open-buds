@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  verify:
+    name: Build, Test & Lint
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Check pure-Kotlin protocol boundary & SPDX headers
+        run: |
+          if grep -rn -E '^import (android|androidx)\.' protocol/src/main/kotlin/; then
+            echo "ERROR: Android/AndroidX import found inside pure-Kotlin :protocol module"
+            exit 1
+          fi
+          MISSING_SPDX=$(grep -rn -L 'SPDX-License-Identifier: GPL-3.0-or-later' app/src protocol/src --include='*.kt' || true)
+          if [ -n "$MISSING_SPDX" ]; then
+            echo "ERROR: Missing SPDX-License-Identifier header in:"
+            echo "$MISSING_SPDX"
+            exit 1
+          fi
+
+      - name: Run unit tests, lint, and debug builds for both flavors
+        run: ./gradlew :protocol:test :app:testPlayDebugUnitTest :app:testGithubDebugUnitTest :app:lintPlayDebug :app:lintGithubDebug :app:assemblePlayDebug :app:assembleGithubDebug --no-daemon
+
+      - name: Verify play flavor has zero INTERNET permission
+        run: |
+          PLAY_MANIFEST="app/build/intermediates/merged_manifest/playDebug/processPlayDebugMainManifest/AndroidManifest.xml"
+          if grep -q 'android.permission.INTERNET' "$PLAY_MANIFEST"; then
+            echo "ERROR: Play flavor merged manifest unexpectedly contains INTERNET permission"
+            exit 1
+          fi

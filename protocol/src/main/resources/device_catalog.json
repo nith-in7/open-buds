@@ -1,0 +1,7465 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-01",
+  "source": "bundled",
+  "brands": [
+    "Apple",
+    "Beats",
+    "Bose",
+    "CMF by Nothing",
+    "DIZO",
+    "JBL",
+    "Jabra",
+    "Noise",
+    "Nothing",
+    "OPPO",
+    "OnePlus",
+    "Samsung",
+    "Sennheiser",
+    "Sony",
+    "Soundcore",
+    "boAt",
+    "realme"
+  ],
+  "notes": "OpenBuds v2 multi-brand JSON device catalog with chipset protocols, quirks, and UI form-factor metadata.",
+  "models": [
+    {
+      "id": "airdopes_supreme",
+      "brand": "boAt",
+      "modelName": "Airdopes Supreme",
+      "aliases": [
+        "Airdopes Prime Supreme"
+      ],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "in_ear_detection",
+        "spatial_audio",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_423_anc",
+      "brand": "boAt",
+      "modelName": "Airdopes 423 ANC",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_800",
+      "brand": "boAt",
+      "modelName": "Airdopes 800",
+      "aliases": [
+        "Airdopes 800 HiDef"
+      ],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "dolby_audio",
+        "spatial_audio",
+        "in_ear_detection",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_flex_454_anc",
+      "brand": "boAt",
+      "modelName": "Airdopes Flex 454 ANC",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "in_ear_detection",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_plus_421_anc",
+      "brand": "boAt",
+      "modelName": "Airdopes Plus 421 ANC",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_plus_422_anc",
+      "brand": "boAt",
+      "modelName": "Airdopes Plus 422 ANC",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_plus_spark_anc",
+      "brand": "boAt",
+      "modelName": "Airdopes Plus Spark ANC",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_plus_221",
+      "brand": "boAt",
+      "modelName": "Airdopes Plus 221",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_plus_222",
+      "brand": "boAt",
+      "modelName": "Airdopes Plus 222",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_plus_223",
+      "brand": "boAt",
+      "modelName": "Airdopes Plus 223",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_plus_224",
+      "brand": "boAt",
+      "modelName": "Airdopes Plus 224",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_plus_aura",
+      "brand": "boAt",
+      "modelName": "Airdopes Plus Aura",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_plus_neo",
+      "brand": "boAt",
+      "modelName": "Airdopes Plus Neo",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_plus_wave",
+      "brand": "boAt",
+      "modelName": "Airdopes Plus Wave",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_prime_300",
+      "brand": "boAt",
+      "modelName": "Airdopes Prime 300",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "spatial_audio",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_prime_413",
+      "brand": "boAt",
+      "modelName": "Airdopes Prime 413",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "spatial_audio",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_prime_511",
+      "brand": "boAt",
+      "modelName": "Airdopes Prime 511",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "spatial_audio",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_prime_512",
+      "brand": "boAt",
+      "modelName": "Airdopes Prime 512",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "spatial_audio",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_prime_513_anc",
+      "brand": "boAt",
+      "modelName": "Airdopes Prime 513 ANC",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_prime_700_anc",
+      "brand": "boAt",
+      "modelName": "Airdopes Prime 700 ANC",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "in_ear_detection",
+        "spatial_audio",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_prime_701_anc",
+      "brand": "boAt",
+      "modelName": "Airdopes Prime 701 ANC",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "in_ear_detection",
+        "spatial_audio",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_prime_702_anc",
+      "brand": "boAt",
+      "modelName": "Airdopes Prime 702 ANC",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "in_ear_detection",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_prime_800d",
+      "brand": "boAt",
+      "modelName": "Airdopes Prime 800D",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "dolby_audio",
+        "spatial_audio",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_prime_raga",
+      "brand": "boAt",
+      "modelName": "Airdopes Prime Raga",
+      "aliases": [],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_clip",
+      "brand": "boAt",
+      "modelName": "Airdopes Clip",
+      "aliases": [
+        "Airdopes ProClip"
+      ],
+      "series": "Airdopes",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "spatial_audio",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "OPEN_EAR",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "nirvana_crown",
+      "brand": "boAt",
+      "modelName": "Nirvana Crown",
+      "aliases": [],
+      "series": "Nirvana",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "spatial_audio",
+        "in_ear_detection",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF9F0A"
+      }
+    },
+    {
+      "id": "nirvana_crystl",
+      "brand": "boAt",
+      "modelName": "Nirvana Crystl",
+      "aliases": [],
+      "series": "Nirvana",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "spatial_audio",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF9F0A"
+      }
+    },
+    {
+      "id": "nirvana_eutopia",
+      "brand": "boAt",
+      "modelName": "Nirvana Eutopia",
+      "aliases": [],
+      "series": "Nirvana",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "spatial_audio",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF9F0A"
+      }
+    },
+    {
+      "id": "nirvana_eutopia_2_anc",
+      "brand": "boAt",
+      "modelName": "Nirvana Eutopia 2 ANC",
+      "aliases": [],
+      "series": "Nirvana",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "spatial_audio",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF9F0A"
+      }
+    },
+    {
+      "id": "nirvana_ion_anc_pro",
+      "brand": "boAt",
+      "modelName": "Nirvana Ion ANC Pro",
+      "aliases": [
+        "Nirvana Ion ANC",
+        "Nirvana Ion ANC 2"
+      ],
+      "series": "Nirvana",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "in_ear_detection",
+        "spatial_audio",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF9F0A"
+      }
+    },
+    {
+      "id": "nirvana_ion_v2",
+      "brand": "boAt",
+      "modelName": "Nirvana Ion V2",
+      "aliases": [],
+      "series": "Nirvana",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "in_ear_detection",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF9F0A"
+      }
+    },
+    {
+      "id": "nirvana_iris",
+      "brand": "boAt",
+      "modelName": "Nirvana Iris",
+      "aliases": [],
+      "series": "Nirvana",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF9F0A"
+      }
+    },
+    {
+      "id": "nirvana_ivy",
+      "brand": "boAt",
+      "modelName": "Nirvana Ivy",
+      "aliases": [],
+      "series": "Nirvana",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "in_ear_detection",
+        "spatial_audio",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF9F0A"
+      }
+    },
+    {
+      "id": "nirvana_ivy_pro",
+      "brand": "boAt",
+      "modelName": "Nirvana Ivy Pro",
+      "aliases": [],
+      "series": "Nirvana",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "dolby_audio",
+        "spatial_audio",
+        "in_ear_detection",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF9F0A"
+      }
+    },
+    {
+      "id": "nirvana_space_2",
+      "brand": "boAt",
+      "modelName": "Nirvana Space 2",
+      "aliases": [
+        "Nirvana Space"
+      ],
+      "series": "Nirvana",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "spatial_audio",
+        "in_ear_detection",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF9F0A"
+      }
+    },
+    {
+      "id": "nirvana_x_tws",
+      "brand": "boAt",
+      "modelName": "Nirvana X TWS",
+      "aliases": [],
+      "series": "Nirvana",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "spatial_audio",
+        "in_ear_detection",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF9F0A"
+      }
+    },
+    {
+      "id": "nirvana_zenith_pro",
+      "brand": "boAt",
+      "modelName": "Nirvana Zenith Pro",
+      "aliases": [
+        "NIRVANA ZENITH",
+        "NIRVANA NEBULA"
+      ],
+      "series": "Nirvana",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "dolby_audio",
+        "spatial_audio",
+        "in_ear_detection",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "touch_customization",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 3
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF9F0A"
+      }
+    },
+    {
+      "id": "rockerz_210_anc",
+      "brand": "boAt",
+      "modelName": "Rockerz 210 ANC",
+      "aliases": [],
+      "series": "Rockerz",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": true,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#30D158"
+      }
+    },
+    {
+      "id": "rockerz_255_max",
+      "brand": "boAt",
+      "modelName": "Rockerz 255 Max",
+      "aliases": [
+        "Rockerz 255 Z Plus",
+        "Rockerz Prime 255Z",
+        "Rockerz Prime 205"
+      ],
+      "series": "Rockerz",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": true,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#30D158"
+      }
+    },
+    {
+      "id": "rockerz_351_anc",
+      "brand": "boAt",
+      "modelName": "Rockerz 351 ANC",
+      "aliases": [],
+      "series": "Rockerz",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": true,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#30D158"
+      }
+    },
+    {
+      "id": "rockerz_512_anc",
+      "brand": "boAt",
+      "modelName": "Rockerz 512 ANC",
+      "aliases": [],
+      "series": "Rockerz",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": true,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#30D158"
+      }
+    },
+    {
+      "id": "rockerz_551_anc_pro",
+      "brand": "boAt",
+      "modelName": "Rockerz 551 ANC Pro",
+      "aliases": [],
+      "series": "Rockerz",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": true,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#30D158"
+      }
+    },
+    {
+      "id": "rockerz_650_pro",
+      "brand": "boAt",
+      "modelName": "Rockerz 650 Pro",
+      "aliases": [],
+      "series": "Rockerz",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "dolby_audio",
+        "spatial_audio",
+        "in_ear_detection",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": true,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#30D158"
+      }
+    },
+    {
+      "id": "rockerz_plus_450_anc",
+      "brand": "boAt",
+      "modelName": "Rockerz Plus 450 ANC",
+      "aliases": [
+        "Rockerz Plus 550 ANC"
+      ],
+      "series": "Rockerz",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW"
+      ],
+      "singleUnitBattery": true,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#30D158"
+      }
+    },
+    {
+      "id": "rockerz_trinity_gen_2",
+      "brand": "boAt",
+      "modelName": "Rockerz Trinity Gen 2",
+      "aliases": [
+        "Rockerz Zen ANC"
+      ],
+      "series": "Rockerz",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "beast_mode",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": true,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#30D158"
+      }
+    },
+    {
+      "id": "airdopes_341_anc",
+      "brand": "boAt",
+      "modelName": "Airdopes 341ANC",
+      "aliases": [
+        "Airdopes 393ANC"
+      ],
+      "series": "Airdopes",
+      "chipset": "Airoha / JieLi (Probe)",
+      "protocolId": "jieli_or_probe",
+      "driverFamily": "CHIPSET_PROBE",
+      "features": [
+        "anc",
+        "ambient",
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "airdopes_classic_probe",
+      "brand": "boAt",
+      "modelName": "Airdopes 141",
+      "aliases": [
+        "Airdopes 131",
+        "Airdopes 148",
+        "Airdopes 161",
+        "Airdopes 281 Pro",
+        "Airdopes 300",
+        "Airdopes 441",
+        "Airdopes Alpha",
+        "Airdopes Prime 412",
+        "Airdopes Ultra Pro"
+      ],
+      "series": "Airdopes",
+      "chipset": "JieLi RCSP / Standard BT",
+      "protocolId": "jieli_or_probe",
+      "driverFamily": "CHIPSET_PROBE",
+      "features": [
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF2D20"
+      }
+    },
+    {
+      "id": "nirvana_legacy_probe",
+      "brand": "boAt",
+      "modelName": "Nirvana 525ANC",
+      "aliases": [
+        "Nirvana Ion",
+        "Nirvana Lucid",
+        "Nirvana Luxe"
+      ],
+      "series": "Nirvana",
+      "chipset": "Airoha / JieLi (Probe)",
+      "protocolId": "jieli_or_probe",
+      "driverFamily": "CHIPSET_PROBE",
+      "features": [
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": false,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF9F0A"
+      }
+    },
+    {
+      "id": "rockerz_legacy_probe",
+      "brand": "boAt",
+      "modelName": "Rockerz 255 Pro+",
+      "aliases": [
+        "Rockerz 103 Pro",
+        "Rockerz 150 Pro",
+        "Rockerz 255 ANC",
+        "Rockerz 301 ANC",
+        "Rockerz 330",
+        "Rockerz 450",
+        "Rockerz 450 Pro",
+        "Rockerz 450R",
+        "Rockerz Prime 415",
+        "Rockerz Trinity Grande"
+      ],
+      "series": "Rockerz",
+      "chipset": "JieLi / Standard BT",
+      "protocolId": "jieli_or_probe",
+      "driverFamily": "CHIPSET_PROBE",
+      "features": [
+        "find_my_buds"
+      ],
+      "ancSubModes": [],
+      "singleUnitBattery": true,
+      "quirks": {
+        "ancOffByte": 4
+      },
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#30D158"
+      }
+    },
+    {
+      "id": "cmf_buds_pro_2",
+      "brand": "CMF by Nothing",
+      "modelName": "CMF Buds Pro 2",
+      "aliases": [
+        "CMF Buds Pro",
+        "CMF Buds"
+      ],
+      "series": "CMF",
+      "chipset": "Nothing SPP v1",
+      "protocolId": "nothing_spp",
+      "driverFamily": "NOTHING_CMF",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "equalizer",
+        "custom_eq",
+        "low_latency",
+        "in_ear_detection",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW",
+        "ADAPTIVE"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FF450A"
+      }
+    },
+    {
+      "id": "nothing_ear_a",
+      "brand": "Nothing",
+      "modelName": "Nothing Ear (a)",
+      "aliases": [
+        "Nothing Ear",
+        "Nothing Ear (2)",
+        "Ear (a)"
+      ],
+      "series": "Ear",
+      "chipset": "Nothing SPP v1",
+      "protocolId": "nothing_spp",
+      "driverFamily": "NOTHING_CMF",
+      "features": [
+        "anc",
+        "ambient",
+        "anc_levels",
+        "equalizer",
+        "custom_eq",
+        "low_latency",
+        "in_ear_detection",
+        "find_my_buds"
+      ],
+      "ancSubModes": [
+        "HIGH",
+        "MID",
+        "LOW",
+        "ADAPTIVE"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#D71921"
+      }
+    },
+    {
+      "id": "jabra_connect_5t",
+      "brand": "Jabra",
+      "modelName": "Jabra Connect 5t",
+      "aliases": [
+        "Connect 5t"
+      ],
+      "series": "Connect",
+      "chipset": "Qualcomm GAIA",
+      "protocolId": "jabra_gaia",
+      "driverFamily": "JABRA_GAIA",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "touch_controls",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_10",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite 10",
+      "aliases": [
+        "Elite 10"
+      ],
+      "series": "Elite",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "spatial_audio",
+        "spatial_head_tracking",
+        "touch_controls",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_10_gen_2",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite 10 Gen 2",
+      "aliases": [
+        "Elite 10 Gen 2"
+      ],
+      "series": "Elite",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "spatial_audio",
+        "spatial_head_tracking",
+        "touch_controls",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_2",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite 2",
+      "aliases": [
+        "Elite 2"
+      ],
+      "series": "Elite",
+      "chipset": "Qualcomm GAIA",
+      "protocolId": "jabra_gaia",
+      "driverFamily": "JABRA_GAIA",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_3",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite 3",
+      "aliases": [
+        "Elite 3"
+      ],
+      "series": "Elite",
+      "chipset": "Qualcomm GAIA",
+      "protocolId": "jabra_gaia",
+      "driverFamily": "JABRA_GAIA",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_3_active",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite 3 Active",
+      "aliases": [
+        "Elite 3 Active"
+      ],
+      "series": "Elite",
+      "chipset": "Qualcomm GAIA",
+      "protocolId": "jabra_gaia",
+      "driverFamily": "JABRA_GAIA",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_4",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite 4",
+      "aliases": [
+        "Elite 4"
+      ],
+      "series": "Elite",
+      "chipset": "Qualcomm GAIA",
+      "protocolId": "jabra_gaia",
+      "driverFamily": "JABRA_GAIA",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_4_active",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite 4 Active",
+      "aliases": [
+        "Elite 4 Active"
+      ],
+      "series": "Elite",
+      "chipset": "Qualcomm GAIA",
+      "protocolId": "jabra_gaia",
+      "driverFamily": "JABRA_GAIA",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_45e",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite 45e",
+      "aliases": [
+        "Elite 45e"
+      ],
+      "series": "Elite",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_45h",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite 45h",
+      "aliases": [
+        "Elite 45h"
+      ],
+      "series": "Elite",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_5",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite 5",
+      "aliases": [
+        "Elite 5"
+      ],
+      "series": "Elite",
+      "chipset": "Qualcomm GAIA",
+      "protocolId": "jabra_gaia",
+      "driverFamily": "JABRA_GAIA",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "touch_controls",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_65e",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite 65e",
+      "aliases": [
+        "Elite 65e"
+      ],
+      "series": "Elite",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_65t",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite 65t",
+      "aliases": [
+        "Elite 65t"
+      ],
+      "series": "Elite",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_7_active",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite 7 Active",
+      "aliases": [
+        "Elite 7 Active"
+      ],
+      "series": "Elite",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "touch_controls",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_7_pro",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite 7 Pro",
+      "aliases": [
+        "Elite 7 Pro"
+      ],
+      "series": "Elite",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "touch_controls",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_7_sport",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite 7 Sport",
+      "aliases": [
+        "Elite 7 Sport"
+      ],
+      "series": "Elite",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "touch_controls",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_75t",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite 75t",
+      "aliases": [
+        "Elite 75t"
+      ],
+      "series": "Elite",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_8_active",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite 8 Active",
+      "aliases": [
+        "Elite 8 Active"
+      ],
+      "series": "Elite",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "spatial_audio",
+        "spatial_head_tracking",
+        "touch_controls",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_8_active_gen_2",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite 8 Active Gen 2",
+      "aliases": [
+        "Elite 8 Active Gen 2"
+      ],
+      "series": "Elite",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "spatial_audio",
+        "spatial_head_tracking",
+        "touch_controls",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_85h",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite 85h",
+      "aliases": [
+        "Elite 85h"
+      ],
+      "series": "Elite",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_85t",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite 85t",
+      "aliases": [
+        "Elite 85t"
+      ],
+      "series": "Elite",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_active_45e",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite Active 45e",
+      "aliases": [
+        "Elite Active 45e"
+      ],
+      "series": "Elite",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_active_65t",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite Active 65t",
+      "aliases": [
+        "Elite Active 65t"
+      ],
+      "series": "Elite",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_active_75t",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite Active 75t",
+      "aliases": [
+        "Elite Active 75t"
+      ],
+      "series": "Elite",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_elite_flex",
+      "brand": "Jabra",
+      "modelName": "Jabra Elite Flex",
+      "aliases": [
+        "Elite Flex"
+      ],
+      "series": "Elite",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_evolve_65e",
+      "brand": "Jabra",
+      "modelName": "Jabra Evolve 65e",
+      "aliases": [
+        "Evolve 65e"
+      ],
+      "series": "Evolve",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_evolve_65t",
+      "brand": "Jabra",
+      "modelName": "Jabra Evolve 65t",
+      "aliases": [
+        "Evolve 65t"
+      ],
+      "series": "Evolve",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_evolve2_55",
+      "brand": "Jabra",
+      "modelName": "Jabra Evolve2 55",
+      "aliases": [
+        "Evolve2 55"
+      ],
+      "series": "Evolve2",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_evolve2_65",
+      "brand": "Jabra",
+      "modelName": "Jabra Evolve2 65",
+      "aliases": [
+        "Evolve2 65"
+      ],
+      "series": "Evolve2",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_evolve2_65_flex",
+      "brand": "Jabra",
+      "modelName": "Jabra Evolve2 65 Flex",
+      "aliases": [
+        "Evolve2 65 Flex"
+      ],
+      "series": "Evolve2",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_evolve2_75",
+      "brand": "Jabra",
+      "modelName": "Jabra Evolve2 75",
+      "aliases": [
+        "Evolve2 75"
+      ],
+      "series": "Evolve2",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_evolve2_85",
+      "brand": "Jabra",
+      "modelName": "Jabra Evolve2 85",
+      "aliases": [
+        "Evolve2 85"
+      ],
+      "series": "Evolve2",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_evolve2_buds",
+      "brand": "Jabra",
+      "modelName": "Jabra Evolve2 Buds",
+      "aliases": [
+        "Evolve2 Buds"
+      ],
+      "series": "Evolve2",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "touch_controls",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "jabra_speak2_75",
+      "brand": "Jabra",
+      "modelName": "Jabra Speak2 75",
+      "aliases": [
+        "Speak2 75"
+      ],
+      "series": "Speak",
+      "chipset": "Jabra GNP",
+      "protocolId": "jabra_gnp",
+      "driverFamily": "JABRA_GNP",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "in_ear",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FFE600"
+      }
+    },
+    {
+      "id": "oppo_enco_quiet",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Quiet",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oppo_enco_m31",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco M31",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_wireless_2s",
+      "brand": "realme",
+      "modelName": "realme Buds Wireless 2S",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oneplus_bullets_wireless_z2",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Bullets Wireless Z2",
+      "aliases": [],
+      "series": "Bullets Wireless",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oppo_enco_m32",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco M32",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_wireless_3",
+      "brand": "realme",
+      "modelName": "realme Buds Wireless 3",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oppo_enco_m33",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco M33",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_wireless_3_neo",
+      "brand": "realme",
+      "modelName": "realme Buds Wireless 3 Neo",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oneplus_bulletswireless_z2_anc",
+      "brand": "OnePlus",
+      "modelName": "OnePlus BulletsWireless Z2 ANC",
+      "aliases": [
+        "OnePlus Bullets Wireless Z2 ANC"
+      ],
+      "series": "Bullets Wireless",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oneplus_bullets_wireless_z3",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Bullets Wireless Z3",
+      "aliases": [],
+      "series": "Bullets Wireless",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "realme_buds_wireless_5_anc",
+      "brand": "realme",
+      "modelName": "realme Buds Wireless 5 ANC",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "realme_buds_wireless_6_neo",
+      "brand": "realme",
+      "modelName": "realme Buds Wireless 6 Neo",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "realme_buds_wireless_6",
+      "brand": "realme",
+      "modelName": "realme Buds Wireless 6",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "realme_buds_wireless_6_anc",
+      "brand": "realme",
+      "modelName": "realme Buds Wireless 6 ANC",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "realme_buds_t100",
+      "brand": "realme",
+      "modelName": "realme Buds T100",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oppo_enco_free",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Free",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oppo_o_free",
+      "brand": "OPPO",
+      "modelName": "OPPO O-Free",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oneplus_buds",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Buds",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oppo_enco_w31",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco W31",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_air_3",
+      "brand": "realme",
+      "modelName": "realme Buds Air 3",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oneplus_buds_z",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Buds Z",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oppo_enco_w51",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco W51",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds",
+        "in_ear"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_q2s",
+      "brand": "realme",
+      "modelName": "realme Buds Q2s",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oneplus_buds_pro",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Buds Pro",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oppo_enco_w11",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco W11",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_air_3s",
+      "brand": "realme",
+      "modelName": "realme Buds Air 3S",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oneplus_buds_z2",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Buds Z2",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oppo_enco_x",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco X",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oneplus_nord_buds",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Nord Buds",
+      "aliases": [],
+      "series": "Nord Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oppo_enco_air",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Air",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_air_3_neo",
+      "brand": "realme",
+      "modelName": "realme Buds Air 3 Neo",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oneplus_buds_n",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Buds N",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oppo_enco_play",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Play",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_air_5_pro",
+      "brand": "realme",
+      "modelName": "realme Buds Air 5 Pro",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oneplus_nord_buds_ce",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Nord Buds CE",
+      "aliases": [],
+      "series": "Nord Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oppo_enco_free2",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Free2",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_air_5",
+      "brand": "realme",
+      "modelName": "realme Buds Air 5",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oneplus_buds_pro_2",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Buds Pro 2",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oppo_enco_buds",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Buds",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_t300",
+      "brand": "realme",
+      "modelName": "realme Buds T300",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oneplus_nord_buds_2",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Nord Buds 2",
+      "aliases": [],
+      "series": "Nord Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oppo_enco_air_lite",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Air Lite",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_t110",
+      "brand": "realme",
+      "modelName": "realme Buds T110",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oneplus_buds_ace",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Buds Ace",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oppo_enco_w31_lite",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco W31 Lite",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oneplus_nord_buds_2r",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Nord Buds 2r",
+      "aliases": [],
+      "series": "Nord Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oppo_enco_r",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco R",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_air6_pro",
+      "brand": "realme",
+      "modelName": "realme Buds Air6 Pro",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oppo_enco_air2",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Air2",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_air6",
+      "brand": "realme",
+      "modelName": "realme Buds Air6",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oneplus_buds_pro_2r",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Buds Pro 2R",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oppo_enco_air2_pro",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Air2 Pro",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_n1_pro",
+      "brand": "realme",
+      "modelName": "realme Buds N1 Pro",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oppo_enco_x2",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco X2",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_t310",
+      "brand": "realme",
+      "modelName": "realme Buds T310",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oneplus_buds_3",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Buds 3",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oppo_enco_free2i",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Free2i",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_n1",
+      "brand": "realme",
+      "modelName": "realme Buds N1",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oneplus_buds_pro_3",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Buds Pro 3",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oppo_enco_air2i",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Air2i",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_t01",
+      "brand": "realme",
+      "modelName": "realme Buds T01",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oneplus_nord_buds_3_pro",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Nord Buds 3 Pro",
+      "aliases": [],
+      "series": "Nord Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oppo_enco_buds2",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Buds2",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_air7",
+      "brand": "realme",
+      "modelName": "realme Buds Air7",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oneplus_buds_v",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Buds V",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oppo_enco_air3",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Air3",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_air7_pro",
+      "brand": "realme",
+      "modelName": "realme Buds Air7 Pro",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oneplus_buds_ace_2",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Buds Ace 2",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oppo_enco_r_pro",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco R Pro",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oneplus_nord_buds_3",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Nord Buds 3",
+      "aliases": [],
+      "series": "Nord Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "realme_buds_t200_lite",
+      "brand": "realme",
+      "modelName": "realme Buds T200 Lite",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oneplus_buds_4",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Buds 4",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "realme_buds_t200",
+      "brand": "realme",
+      "modelName": "realme Buds T200",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oppo_enco_r2",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco R2",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_t200x",
+      "brand": "realme",
+      "modelName": "realme Buds T200x",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oneplus_nord_buds_3r",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Nord Buds 3r",
+      "aliases": [],
+      "series": "Nord Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oppo_enco_air3_pro",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Air3 Pro",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_clip",
+      "brand": "realme",
+      "modelName": "realme Buds Clip",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "OPEN_EAR",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oneplus_open_buds",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Open Buds",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oppo_enco_free3",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Free3",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_techlife_buds",
+      "brand": "realme",
+      "modelName": "realme TechLife Buds",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "realme_techlife_buds_t100",
+      "brand": "realme",
+      "modelName": "realme TechLife Buds T100",
+      "aliases": [
+        "realme Buds T100"
+      ],
+      "series": "Buds T",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oneplus_buds_3v",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Buds 3V",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oneplus_buds_ace_3",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Buds Ace 3",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "realme_buds_t500_pro",
+      "brand": "realme",
+      "modelName": "realme Buds T500 Pro",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oppo_enco_x3i",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco X3i",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_air8",
+      "brand": "realme",
+      "modelName": "realme Buds Air8",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oneplus_nord_buds_4_pro",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Nord Buds 4 Pro",
+      "aliases": [],
+      "series": "Nord Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "realme_buds_air8_pro",
+      "brand": "realme",
+      "modelName": "realme Buds Air8 Pro",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oppo_enco_air3i",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Air3i",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oneplus_nord_buds_4",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Nord Buds 4",
+      "aliases": [],
+      "series": "Nord Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "realme_buds_t500",
+      "brand": "realme",
+      "modelName": "realme Buds T500",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oppo_enco_x3",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco X3",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oneplus_flow_buds",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Flow Buds",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "realme_buds_t500_pro_harry_potter_edition",
+      "brand": "realme",
+      "modelName": "realme Buds T500 Pro Harry Potter Edition",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oppo_enco_air3s",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Air3s",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oneplus_buds_pro_4",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Buds Pro 4",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "realme_techlife_buds_t500_pro",
+      "brand": "realme",
+      "modelName": "realme TechLife Buds T500 Pro",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "oppo_enco_air4_pro",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Air4 Pro",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oppo_enco_buds2_pro",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Buds2 Pro",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oppo_enco_r3",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco R3",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oppo_enco_air_3i",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Air 3i",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oppo_enco_free4",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Free4",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oppo_enco_air4",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Air4",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oppo_enco_air4i",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Air4i",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oppo_enco_r3_pro",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco R3 Pro",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oppo_enco_buds3_pro",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Buds3 Pro+",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oppo_enco_buds3",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Buds3",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oppo_enco_r4",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco R4",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oppo_enco_r5",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco R5",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oppo_enco_clip",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Clip",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "OPEN_EAR",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oppo_enco_x3s",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco X3s",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oppo_enco_air5_pro",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Air5 Pro",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oppo_enco_air5s",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Air5s",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oppo_enco_air5",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Air5",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oppo_enco_clip2",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Clip2",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "OPEN_EAR",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oneplus_buds_clip",
+      "brand": "OnePlus",
+      "modelName": "OnePlus Buds Clip",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "OPEN_EAR",
+        "accentColor": "#EB0028"
+      }
+    },
+    {
+      "id": "oppo_enco_x4",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco X4",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "in_ear",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oppo_enco_air4s",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Air4s",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "ambient",
+        "anc",
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "oppo_enco_buds3s",
+      "brand": "OPPO",
+      "modelName": "OPPO Enco Buds3s",
+      "aliases": [],
+      "series": "Enco",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "custom_eq",
+        "equalizer",
+        "find_my_buds",
+        "low_latency",
+        "spatial_audio"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#009E60"
+      }
+    },
+    {
+      "id": "realme_buds_air_2_neo",
+      "brand": "realme",
+      "modelName": "realme Buds Air 2 Neo",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "realme_buds_air",
+      "brand": "realme",
+      "modelName": "realme Buds Air",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "realme_cobble_speaker",
+      "brand": "realme",
+      "modelName": "realme Cobble Speaker",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds",
+        "low_latency"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "realme_buds_q2",
+      "brand": "realme",
+      "modelName": "realme Buds Q2",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "realme_buds_air_pro",
+      "brand": "realme",
+      "modelName": "realme Buds Air Pro",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "realme_brick_speaker",
+      "brand": "realme",
+      "modelName": "realme Brick Speaker",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "realme_buds_air_2",
+      "brand": "realme",
+      "modelName": "realme Buds Air 2",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "realme_buds_wireless_2",
+      "brand": "realme",
+      "modelName": "realme Buds Wireless 2",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "realme_buds_wireless_2_neo",
+      "brand": "realme",
+      "modelName": "realme Buds Wireless 2 Neo",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "dizo_wireless",
+      "brand": "DIZO",
+      "modelName": "DIZO Wireless",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#00C853"
+      }
+    },
+    {
+      "id": "dizo_gopods_d",
+      "brand": "DIZO",
+      "modelName": "DIZO GoPods D",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00C853"
+      }
+    },
+    {
+      "id": "dizo_gopods",
+      "brand": "DIZO",
+      "modelName": "DIZO GoPods",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00C853"
+      }
+    },
+    {
+      "id": "realme_pocket_speaker",
+      "brand": "realme",
+      "modelName": "realme Pocket Speaker",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "realme_buds_wireless_pro",
+      "brand": "realme",
+      "modelName": "realme Buds Wireless Pro",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "realme_buds_air_neo",
+      "brand": "realme",
+      "modelName": "realme Buds Air Neo",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "OnePlus OPOv1",
+      "protocolId": "oneplus_opo",
+      "driverFamily": "ONEPLUS_OPO",
+      "features": [
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FFC915"
+      }
+    },
+    {
+      "id": "soundcore_q20i",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Q20i",
+      "aliases": [
+        "Q20i"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_q11i",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Q11i",
+      "aliases": [
+        "Q11i"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_life_q35",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Life Q35",
+      "aliases": [
+        "Life Q35"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_life_q30",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Life Q30",
+      "aliases": [
+        "Life Q30"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_q30",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Q30",
+      "aliases": [
+        "Q30"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_life_tune",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Life Tune",
+      "aliases": [
+        "Life Tune"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_life_tune_pro",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Life Tune Pro",
+      "aliases": [
+        "Life Tune Pro"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_vortex",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Vortex",
+      "aliases": [
+        "Vortex"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_life_2_neo",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Life 2 Neo",
+      "aliases": [
+        "Life 2 Neo"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_space_one",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Space One",
+      "aliases": [
+        "Space One"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_space_q45",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Space Q45",
+      "aliases": [
+        "Space Q45"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_space_one_pro",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Space One Pro",
+      "aliases": [
+        "Space One Pro"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_c30i",
+      "brand": "Soundcore",
+      "modelName": "Soundcore C30i",
+      "aliases": [
+        "C30i"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OPEN_EAR",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_aeroclip",
+      "brand": "Soundcore",
+      "modelName": "Soundcore AeroClip",
+      "aliases": [
+        "AeroClip"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_v20i",
+      "brand": "Soundcore",
+      "modelName": "Soundcore V20i",
+      "aliases": [
+        "V20i"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OPEN_EAR",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_liberty_2_pro",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Liberty 2 Pro",
+      "aliases": [
+        "Liberty 2 Pro"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_life_dot_2s",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Life Dot 2S",
+      "aliases": [
+        "Life Dot 2S"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_life_dot_2_nc",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Life Dot 2 NC",
+      "aliases": [
+        "Life Dot 2 NC"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_life_a2_nc",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Life A2 NC",
+      "aliases": [
+        "Life A2 NC"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_life_note_3",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Life Note 3",
+      "aliases": [
+        "Life Note 3"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_life_p3",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Life P3",
+      "aliases": [
+        "Life P3"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_space_a40",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Space A40",
+      "aliases": [
+        "Space A40"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_life_p2_mini",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Life P2 Mini",
+      "aliases": [
+        "Life P2 Mini"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_life_note_3s",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Life Note 3S",
+      "aliases": [
+        "Life Note 3S"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_liberty_4_nc",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Liberty 4 NC",
+      "aliases": [
+        "Liberty 4 NC"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_a20i",
+      "brand": "Soundcore",
+      "modelName": "Soundcore A20i",
+      "aliases": [
+        "A20i"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_p20i",
+      "brand": "Soundcore",
+      "modelName": "Soundcore P20i",
+      "aliases": [
+        "P20i"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_p25i",
+      "brand": "Soundcore",
+      "modelName": "Soundcore P25i",
+      "aliases": [
+        "P25i"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_r50i",
+      "brand": "Soundcore",
+      "modelName": "Soundcore R50i",
+      "aliases": [
+        "R50i"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_liberty_air_2_pro",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Liberty Air 2 Pro",
+      "aliases": [
+        "Liberty Air 2 Pro"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_liberty_3_pro",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Liberty 3 Pro",
+      "aliases": [
+        "Liberty 3 Pro"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_liberty_4",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Liberty 4",
+      "aliases": [
+        "Liberty 4"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_liberty_4_pro",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Liberty 4 Pro",
+      "aliases": [
+        "Liberty 4 Pro"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_p40i",
+      "brand": "Soundcore",
+      "modelName": "Soundcore P40i",
+      "aliases": [
+        "P40i"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_liberty_5",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Liberty 5",
+      "aliases": [
+        "Liberty 5"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_p30i",
+      "brand": "Soundcore",
+      "modelName": "Soundcore P30i",
+      "aliases": [
+        "P30i"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_r50i_nc",
+      "brand": "Soundcore",
+      "modelName": "Soundcore R50i NC",
+      "aliases": [
+        "R50i NC"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_sport_x20",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Sport X20",
+      "aliases": [
+        "Sport X20"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_c50i",
+      "brand": "Soundcore",
+      "modelName": "Soundcore C50i",
+      "aliases": [
+        "C50i"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_p31i",
+      "brand": "Soundcore",
+      "modelName": "Soundcore P31i",
+      "aliases": [
+        "P31i"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_r60i_nc",
+      "brand": "Soundcore",
+      "modelName": "Soundcore R60i NC",
+      "aliases": [
+        "R60i NC"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_sleep_a30",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Sleep A30",
+      "aliases": [
+        "Sleep A30"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "soundcore_space_2",
+      "brand": "Soundcore",
+      "modelName": "Soundcore Space 2",
+      "aliases": [
+        "Space 2"
+      ],
+      "series": "Soundcore",
+      "chipset": "Anker Soundcore",
+      "protocolId": "soundcore_rfcomm",
+      "driverFamily": "SOUNDCORE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#00A7E1"
+      }
+    },
+    {
+      "id": "wh_1000xm5",
+      "brand": "Sony",
+      "modelName": "WH-1000XM5",
+      "aliases": [
+        "Sony WH-1000XM5"
+      ],
+      "series": "Sony",
+      "chipset": "sony_tandem",
+      "protocolId": "sony_tandem",
+      "driverFamily": "SONY_TANDEM",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#D8A25E"
+      }
+    },
+    {
+      "id": "wh_1000xm4",
+      "brand": "Sony",
+      "modelName": "WH-1000XM4",
+      "aliases": [
+        "Sony WH-1000XM4"
+      ],
+      "series": "Sony",
+      "chipset": "sony_tandem",
+      "protocolId": "sony_tandem",
+      "driverFamily": "SONY_TANDEM",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#D8A25E"
+      }
+    },
+    {
+      "id": "wh_1000xm3",
+      "brand": "Sony",
+      "modelName": "WH-1000XM3",
+      "aliases": [
+        "Sony WH-1000XM3"
+      ],
+      "series": "Sony",
+      "chipset": "sony_tandem",
+      "protocolId": "sony_tandem",
+      "driverFamily": "SONY_TANDEM",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#D8A25E"
+      }
+    },
+    {
+      "id": "wh_ch720n",
+      "brand": "Sony",
+      "modelName": "WH-CH720N",
+      "aliases": [
+        "Sony WH-CH720N"
+      ],
+      "series": "Sony",
+      "chipset": "sony_tandem",
+      "protocolId": "sony_tandem",
+      "driverFamily": "SONY_TANDEM",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#D8A25E"
+      }
+    },
+    {
+      "id": "ult_wear",
+      "brand": "Sony",
+      "modelName": "ULT WEAR",
+      "aliases": [
+        "WH-ULT900N"
+      ],
+      "series": "Sony",
+      "chipset": "sony_tandem",
+      "protocolId": "sony_tandem",
+      "driverFamily": "SONY_TANDEM",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#D8A25E"
+      }
+    },
+    {
+      "id": "wf_1000xm5",
+      "brand": "Sony",
+      "modelName": "WF-1000XM5",
+      "aliases": [
+        "Sony WF-1000XM5"
+      ],
+      "series": "Sony",
+      "chipset": "sony_tandem",
+      "protocolId": "sony_tandem",
+      "driverFamily": "SONY_TANDEM",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#D8A25E"
+      }
+    },
+    {
+      "id": "wf_1000xm4",
+      "brand": "Sony",
+      "modelName": "WF-1000XM4",
+      "aliases": [
+        "Sony WF-1000XM4"
+      ],
+      "series": "Sony",
+      "chipset": "sony_tandem",
+      "protocolId": "sony_tandem",
+      "driverFamily": "SONY_TANDEM",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#D8A25E"
+      }
+    },
+    {
+      "id": "wf_c700n",
+      "brand": "Sony",
+      "modelName": "WF-C700N",
+      "aliases": [
+        "Sony WF-C700N"
+      ],
+      "series": "Sony",
+      "chipset": "sony_tandem",
+      "protocolId": "sony_tandem",
+      "driverFamily": "SONY_TANDEM",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#D8A25E"
+      }
+    },
+    {
+      "id": "linkbuds_s",
+      "brand": "Sony",
+      "modelName": "LinkBuds S",
+      "aliases": [
+        "WF-LS900N"
+      ],
+      "series": "Sony",
+      "chipset": "sony_tandem",
+      "protocolId": "sony_tandem",
+      "driverFamily": "SONY_TANDEM",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#D8A25E"
+      }
+    },
+    {
+      "id": "linkbuds_fit",
+      "brand": "Sony",
+      "modelName": "LinkBuds Fit",
+      "aliases": [
+        "WF-LS910N"
+      ],
+      "series": "Sony",
+      "chipset": "sony_tandem",
+      "protocolId": "sony_tandem",
+      "driverFamily": "SONY_TANDEM",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#D8A25E"
+      }
+    },
+    {
+      "id": "bose_quietcomfort_ultra_headphones",
+      "brand": "Bose",
+      "modelName": "Bose QuietComfort Ultra Headphones",
+      "aliases": [
+        "Bose QC Ultra Headphones"
+      ],
+      "series": "Bose",
+      "chipset": "bose_bmap",
+      "protocolId": "bose_bmap",
+      "driverFamily": "BOSE_BMAP",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#A0A8B0"
+      }
+    },
+    {
+      "id": "bose_quietcomfort_ultra_earbuds",
+      "brand": "Bose",
+      "modelName": "Bose QuietComfort Ultra Earbuds",
+      "aliases": [
+        "Bose QC Ultra Earbuds"
+      ],
+      "series": "Bose",
+      "chipset": "bose_bmap",
+      "protocolId": "bose_bmap",
+      "driverFamily": "BOSE_BMAP",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#A0A8B0"
+      }
+    },
+    {
+      "id": "bose_quietcomfort_45",
+      "brand": "Bose",
+      "modelName": "Bose QuietComfort 45",
+      "aliases": [
+        "Bose QC45"
+      ],
+      "series": "Bose",
+      "chipset": "bose_bmap",
+      "protocolId": "bose_bmap",
+      "driverFamily": "BOSE_BMAP",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#A0A8B0"
+      }
+    },
+    {
+      "id": "bose_quietcomfort_35_ii",
+      "brand": "Bose",
+      "modelName": "Bose QuietComfort 35 II",
+      "aliases": [
+        "Bose QC35 II"
+      ],
+      "series": "Bose",
+      "chipset": "bose_bmap",
+      "protocolId": "bose_bmap",
+      "driverFamily": "BOSE_BMAP",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#A0A8B0"
+      }
+    },
+    {
+      "id": "bose_noise_cancelling_headphones_700",
+      "brand": "Bose",
+      "modelName": "Bose Noise Cancelling Headphones 700",
+      "aliases": [
+        "Bose NC 700"
+      ],
+      "series": "Bose",
+      "chipset": "bose_bmap",
+      "protocolId": "bose_bmap",
+      "driverFamily": "BOSE_BMAP",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#A0A8B0"
+      }
+    },
+    {
+      "id": "bose_quietcomfort_earbuds_ii",
+      "brand": "Bose",
+      "modelName": "Bose QuietComfort Earbuds II",
+      "aliases": [
+        "Bose QC Earbuds II"
+      ],
+      "series": "Bose",
+      "chipset": "bose_bmap",
+      "protocolId": "bose_bmap",
+      "driverFamily": "BOSE_BMAP",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#A0A8B0"
+      }
+    },
+    {
+      "id": "galaxy_buds3_pro",
+      "brand": "Samsung",
+      "modelName": "Galaxy Buds3 Pro",
+      "aliases": [
+        "Samsung Galaxy Buds3 Pro"
+      ],
+      "series": "Samsung",
+      "chipset": "samsung_buds",
+      "protocolId": "samsung_buds",
+      "driverFamily": "SAMSUNG_BUDS",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#1428A0"
+      }
+    },
+    {
+      "id": "galaxy_buds3",
+      "brand": "Samsung",
+      "modelName": "Galaxy Buds3",
+      "aliases": [
+        "Samsung Galaxy Buds3"
+      ],
+      "series": "Samsung",
+      "chipset": "samsung_buds",
+      "protocolId": "samsung_buds",
+      "driverFamily": "SAMSUNG_BUDS",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#1428A0"
+      }
+    },
+    {
+      "id": "galaxy_buds2_pro",
+      "brand": "Samsung",
+      "modelName": "Galaxy Buds2 Pro",
+      "aliases": [
+        "Samsung Galaxy Buds2 Pro"
+      ],
+      "series": "Samsung",
+      "chipset": "samsung_buds",
+      "protocolId": "samsung_buds",
+      "driverFamily": "SAMSUNG_BUDS",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#1428A0"
+      }
+    },
+    {
+      "id": "galaxy_buds2",
+      "brand": "Samsung",
+      "modelName": "Galaxy Buds2",
+      "aliases": [
+        "Samsung Galaxy Buds2"
+      ],
+      "series": "Samsung",
+      "chipset": "samsung_buds",
+      "protocolId": "samsung_buds",
+      "driverFamily": "SAMSUNG_BUDS",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#1428A0"
+      }
+    },
+    {
+      "id": "galaxy_buds_fe",
+      "brand": "Samsung",
+      "modelName": "Galaxy Buds FE",
+      "aliases": [
+        "Samsung Galaxy Buds FE"
+      ],
+      "series": "Samsung",
+      "chipset": "samsung_buds",
+      "protocolId": "samsung_buds",
+      "driverFamily": "SAMSUNG_BUDS",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#1428A0"
+      }
+    },
+    {
+      "id": "galaxy_buds_pro",
+      "brand": "Samsung",
+      "modelName": "Galaxy Buds Pro",
+      "aliases": [
+        "Samsung Galaxy Buds Pro"
+      ],
+      "series": "Samsung",
+      "chipset": "samsung_buds",
+      "protocolId": "samsung_buds",
+      "driverFamily": "SAMSUNG_BUDS",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#1428A0"
+      }
+    },
+    {
+      "id": "galaxy_buds_live",
+      "brand": "Samsung",
+      "modelName": "Galaxy Buds Live",
+      "aliases": [
+        "Samsung Galaxy Buds Live"
+      ],
+      "series": "Samsung",
+      "chipset": "samsung_buds",
+      "protocolId": "samsung_buds",
+      "driverFamily": "SAMSUNG_BUDS",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#1428A0"
+      }
+    },
+    {
+      "id": "galaxy_buds",
+      "brand": "Samsung",
+      "modelName": "Galaxy Buds+",
+      "aliases": [
+        "Samsung Galaxy Buds+"
+      ],
+      "series": "Samsung",
+      "chipset": "samsung_buds",
+      "protocolId": "samsung_buds",
+      "driverFamily": "SAMSUNG_BUDS",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#1428A0"
+      }
+    },
+    {
+      "id": "sennheiser_momentum_4",
+      "brand": "Sennheiser",
+      "modelName": "Sennheiser MOMENTUM 4",
+      "aliases": [
+        "MOMENTUM 4"
+      ],
+      "series": "Sennheiser",
+      "chipset": "sennheiser_gaia",
+      "protocolId": "sennheiser_gaia",
+      "driverFamily": "SENNHEISER_GAIA",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#0096D6"
+      }
+    },
+    {
+      "id": "sennheiser_momentum_true_wireless_4",
+      "brand": "Sennheiser",
+      "modelName": "Sennheiser MOMENTUM True Wireless 4",
+      "aliases": [
+        "MOMENTUM TW 4"
+      ],
+      "series": "Sennheiser",
+      "chipset": "sennheiser_gaia",
+      "protocolId": "sennheiser_gaia",
+      "driverFamily": "SENNHEISER_GAIA",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#0096D6"
+      }
+    },
+    {
+      "id": "sennheiser_momentum_true_wireless_3",
+      "brand": "Sennheiser",
+      "modelName": "Sennheiser MOMENTUM True Wireless 3",
+      "aliases": [
+        "MOMENTUM TW 3"
+      ],
+      "series": "Sennheiser",
+      "chipset": "sennheiser_gaia",
+      "protocolId": "sennheiser_gaia",
+      "driverFamily": "SENNHEISER_GAIA",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#0096D6"
+      }
+    },
+    {
+      "id": "sennheiser_accentum_plus",
+      "brand": "Sennheiser",
+      "modelName": "Sennheiser ACCENTUM Plus",
+      "aliases": [
+        "ACCENTUM Plus"
+      ],
+      "series": "Sennheiser",
+      "chipset": "sennheiser_gaia",
+      "protocolId": "sennheiser_gaia",
+      "driverFamily": "SENNHEISER_GAIA",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#0096D6"
+      }
+    },
+    {
+      "id": "sennheiser_accentum_wireless",
+      "brand": "Sennheiser",
+      "modelName": "Sennheiser ACCENTUM Wireless",
+      "aliases": [
+        "ACCENTUM"
+      ],
+      "series": "Sennheiser",
+      "chipset": "sennheiser_gaia",
+      "protocolId": "sennheiser_gaia",
+      "driverFamily": "SENNHEISER_GAIA",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#0096D6"
+      }
+    },
+    {
+      "id": "sennheiser_accentum_true_wireless",
+      "brand": "Sennheiser",
+      "modelName": "Sennheiser ACCENTUM True Wireless",
+      "aliases": [
+        "ACCENTUM TW"
+      ],
+      "series": "Sennheiser",
+      "chipset": "sennheiser_gaia",
+      "protocolId": "sennheiser_gaia",
+      "driverFamily": "SENNHEISER_GAIA",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#0096D6"
+      }
+    },
+    {
+      "id": "jbl_tour_pro_3",
+      "brand": "JBL",
+      "modelName": "JBL Tour Pro 3",
+      "aliases": [],
+      "series": "JBL",
+      "chipset": "jbl_haa",
+      "protocolId": "jbl_haa",
+      "driverFamily": "JBL_HAA",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF5500"
+      }
+    },
+    {
+      "id": "jbl_tour_pro_2",
+      "brand": "JBL",
+      "modelName": "JBL Tour Pro 2",
+      "aliases": [],
+      "series": "JBL",
+      "chipset": "jbl_haa",
+      "protocolId": "jbl_haa",
+      "driverFamily": "JBL_HAA",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF5500"
+      }
+    },
+    {
+      "id": "jbl_tour_one_m2",
+      "brand": "JBL",
+      "modelName": "JBL Tour One M2",
+      "aliases": [],
+      "series": "JBL",
+      "chipset": "jbl_haa",
+      "protocolId": "jbl_haa",
+      "driverFamily": "JBL_HAA",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#FF5500"
+      }
+    },
+    {
+      "id": "jbl_live_beam_3",
+      "brand": "JBL",
+      "modelName": "JBL Live Beam 3",
+      "aliases": [],
+      "series": "JBL",
+      "chipset": "jbl_haa",
+      "protocolId": "jbl_haa",
+      "driverFamily": "JBL_HAA",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF5500"
+      }
+    },
+    {
+      "id": "jbl_live_pro_2_tws",
+      "brand": "JBL",
+      "modelName": "JBL Live Pro 2 TWS",
+      "aliases": [],
+      "series": "JBL",
+      "chipset": "jbl_haa",
+      "protocolId": "jbl_haa",
+      "driverFamily": "JBL_HAA",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF5500"
+      }
+    },
+    {
+      "id": "jbl_live_770nc",
+      "brand": "JBL",
+      "modelName": "JBL Live 770NC",
+      "aliases": [],
+      "series": "JBL",
+      "chipset": "jbl_haa",
+      "protocolId": "jbl_haa",
+      "driverFamily": "JBL_HAA",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#FF5500"
+      }
+    },
+    {
+      "id": "jbl_tune_beam_2",
+      "brand": "JBL",
+      "modelName": "JBL Tune Beam 2",
+      "aliases": [],
+      "series": "JBL",
+      "chipset": "jbl_haa",
+      "protocolId": "jbl_haa",
+      "driverFamily": "JBL_HAA",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#FF5500"
+      }
+    },
+    {
+      "id": "jbl_wave_buds_2",
+      "brand": "JBL",
+      "modelName": "JBL Wave Buds 2",
+      "aliases": [],
+      "series": "JBL",
+      "chipset": "jbl_haa",
+      "protocolId": "jbl_haa",
+      "driverFamily": "JBL_HAA",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#FF5500"
+      }
+    },
+    {
+      "id": "airpods_pro_3",
+      "brand": "Apple",
+      "modelName": "AirPods Pro 3",
+      "aliases": [
+        "AirPods Pro (3rd gen)"
+      ],
+      "series": "AirPods",
+      "chipset": "Apple H1/H2 (AAP)",
+      "protocolId": "apple_aap",
+      "driverFamily": "APPLE_AAP",
+      "features": [
+        "anc",
+        "ambient",
+        "in_ear"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#E5E5EA"
+      }
+    },
+    {
+      "id": "airpods_pro_2_usb_c",
+      "brand": "Apple",
+      "modelName": "AirPods Pro 2 (USB-C)",
+      "aliases": [
+        "AirPods Pro (2nd generation, USB-C)"
+      ],
+      "series": "AirPods",
+      "chipset": "Apple H1/H2 (AAP)",
+      "protocolId": "apple_aap",
+      "driverFamily": "APPLE_AAP",
+      "features": [
+        "anc",
+        "ambient",
+        "in_ear"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#E5E5EA"
+      }
+    },
+    {
+      "id": "airpods_pro_2",
+      "brand": "Apple",
+      "modelName": "AirPods Pro 2",
+      "aliases": [
+        "AirPods Pro (2nd generation)"
+      ],
+      "series": "AirPods",
+      "chipset": "Apple H1/H2 (AAP)",
+      "protocolId": "apple_aap",
+      "driverFamily": "APPLE_AAP",
+      "features": [
+        "anc",
+        "ambient",
+        "in_ear"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#E5E5EA"
+      }
+    },
+    {
+      "id": "airpods_pro",
+      "brand": "Apple",
+      "modelName": "AirPods Pro",
+      "aliases": [
+        "AirPods Pro (1st gen)"
+      ],
+      "series": "AirPods",
+      "chipset": "Apple H1/H2 (AAP)",
+      "protocolId": "apple_aap",
+      "driverFamily": "APPLE_AAP",
+      "features": [
+        "anc",
+        "ambient",
+        "in_ear"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#E5E5EA"
+      }
+    },
+    {
+      "id": "airpods_4_anc",
+      "brand": "Apple",
+      "modelName": "AirPods 4 (ANC)",
+      "aliases": [
+        "AirPods 4 with Active Noise Cancellation"
+      ],
+      "series": "AirPods",
+      "chipset": "Apple H1/H2 (AAP)",
+      "protocolId": "apple_aap",
+      "driverFamily": "APPLE_AAP",
+      "features": [
+        "anc",
+        "ambient",
+        "in_ear"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#E5E5EA"
+      }
+    },
+    {
+      "id": "airpods_4",
+      "brand": "Apple",
+      "modelName": "AirPods 4",
+      "aliases": [],
+      "series": "AirPods",
+      "chipset": "Apple H1/H2 (AAP)",
+      "protocolId": "apple_aap",
+      "driverFamily": "APPLE_AAP",
+      "features": [
+        "in_ear"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#E5E5EA"
+      }
+    },
+    {
+      "id": "airpods_3rd_gen",
+      "brand": "Apple",
+      "modelName": "AirPods (3rd gen)",
+      "aliases": [
+        "AirPods (3rd generation)"
+      ],
+      "series": "AirPods",
+      "chipset": "Apple H1/H2 (AAP)",
+      "protocolId": "apple_aap",
+      "driverFamily": "APPLE_AAP",
+      "features": [
+        "in_ear"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#E5E5EA"
+      }
+    },
+    {
+      "id": "airpods_2nd_gen",
+      "brand": "Apple",
+      "modelName": "AirPods (2nd gen)",
+      "aliases": [
+        "AirPods (2nd generation)"
+      ],
+      "series": "AirPods",
+      "chipset": "Apple H1/H2 (AAP)",
+      "protocolId": "apple_aap",
+      "driverFamily": "APPLE_AAP",
+      "features": [
+        "in_ear"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#E5E5EA"
+      }
+    },
+    {
+      "id": "airpods_1st_gen",
+      "brand": "Apple",
+      "modelName": "AirPods (1st gen)",
+      "aliases": [
+        "AirPods"
+      ],
+      "series": "AirPods",
+      "chipset": "Apple H1/H2 (AAP)",
+      "protocolId": "apple_aap",
+      "driverFamily": "APPLE_AAP",
+      "features": [
+        "in_ear"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#E5E5EA"
+      }
+    },
+    {
+      "id": "airpods_max_usb_c",
+      "brand": "Apple",
+      "modelName": "AirPods Max (USB-C)",
+      "aliases": [],
+      "series": "AirPods",
+      "chipset": "Apple H1/H2 (AAP)",
+      "protocolId": "apple_aap",
+      "driverFamily": "APPLE_AAP",
+      "features": [
+        "anc",
+        "ambient",
+        "in_ear"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#E5E5EA"
+      }
+    },
+    {
+      "id": "airpods_max",
+      "brand": "Apple",
+      "modelName": "AirPods Max",
+      "aliases": [],
+      "series": "AirPods",
+      "chipset": "Apple H1/H2 (AAP)",
+      "protocolId": "apple_aap",
+      "driverFamily": "APPLE_AAP",
+      "features": [
+        "anc",
+        "ambient",
+        "in_ear"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#E5E5EA"
+      }
+    },
+    {
+      "id": "beats_studio_pro",
+      "brand": "Beats",
+      "modelName": "Beats Studio Pro",
+      "aliases": [],
+      "series": "Beats",
+      "chipset": "Apple H1/H2 (AAP)",
+      "protocolId": "apple_aap",
+      "driverFamily": "APPLE_AAP",
+      "features": [
+        "anc",
+        "ambient"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#E01E37"
+      }
+    },
+    {
+      "id": "beats_studio_buds",
+      "brand": "Beats",
+      "modelName": "Beats Studio Buds+",
+      "aliases": [],
+      "series": "Beats",
+      "chipset": "Apple H1/H2 (AAP)",
+      "protocolId": "apple_aap",
+      "driverFamily": "APPLE_AAP",
+      "features": [
+        "anc",
+        "ambient"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#E01E37"
+      }
+    },
+    {
+      "id": "beats_fit_pro",
+      "brand": "Beats",
+      "modelName": "Beats Fit Pro",
+      "aliases": [],
+      "series": "Beats",
+      "chipset": "Apple H1/H2 (AAP)",
+      "protocolId": "apple_aap",
+      "driverFamily": "APPLE_AAP",
+      "features": [
+        "anc",
+        "ambient",
+        "in_ear"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#E01E37"
+      }
+    },
+    {
+      "id": "beats_solo_pro",
+      "brand": "Beats",
+      "modelName": "Beats Solo Pro",
+      "aliases": [],
+      "series": "Beats",
+      "chipset": "Apple H1/H2 (AAP)",
+      "protocolId": "apple_aap",
+      "driverFamily": "APPLE_AAP",
+      "features": [
+        "anc",
+        "ambient"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#E01E37"
+      }
+    },
+    {
+      "id": "beats_solo3",
+      "brand": "Beats",
+      "modelName": "Beats Solo3",
+      "aliases": [],
+      "series": "Beats",
+      "chipset": "Apple H1/H2 (AAP)",
+      "protocolId": "apple_aap",
+      "driverFamily": "APPLE_AAP",
+      "features": [],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#E01E37"
+      }
+    },
+    {
+      "id": "beats_flex",
+      "brand": "Beats",
+      "modelName": "Beats Flex",
+      "aliases": [],
+      "series": "Beats",
+      "chipset": "Apple H1/H2 (AAP)",
+      "protocolId": "apple_aap",
+      "driverFamily": "APPLE_AAP",
+      "features": [],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#E01E37"
+      }
+    },
+    {
+      "id": "powerbeats_pro",
+      "brand": "Beats",
+      "modelName": "Powerbeats Pro",
+      "aliases": [],
+      "series": "Beats",
+      "chipset": "Apple H1/H2 (AAP)",
+      "protocolId": "apple_aap",
+      "driverFamily": "APPLE_AAP",
+      "features": [
+        "in_ear"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#E01E37"
+      }
+    },
+    {
+      "id": "noise_earbuds",
+      "brand": "Noise",
+      "modelName": "Noise Earbuds",
+      "aliases": [
+        "NOISE EARBUDS",
+        "Noise Buds"
+      ],
+      "series": "Buds",
+      "chipset": "Bluetrum AB-Mate",
+      "protocolId": "bluetrum_abmate",
+      "driverFamily": "BLUETRUM_ABMATE",
+      "features": [],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#D8FF00"
+      }
+    },
+    {
+      "id": "noise_air_buds_6",
+      "brand": "Noise",
+      "modelName": "Noise Air Buds 6",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "Bluetrum AB-Mate",
+      "protocolId": "bluetrum_abmate",
+      "driverFamily": "BLUETRUM_ABMATE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "low_latency",
+        "in_ear_detection",
+        "spatial_audio",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#D8FF00"
+      }
+    },
+    {
+      "id": "noise_master_buds",
+      "brand": "Noise",
+      "modelName": "Noise Master Buds",
+      "aliases": [
+        "Noise Buds 1"
+      ],
+      "series": "Buds",
+      "chipset": "BES TOTA v2",
+      "protocolId": "bes_tota_v2",
+      "driverFamily": "BOAT_BES",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "low_latency",
+        "in_ear_detection",
+        "spatial_audio",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#D8FF00"
+      }
+    },
+    {
+      "id": "noise_buds_n1",
+      "brand": "Noise",
+      "modelName": "Noise Buds N1",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "Bluetrum AB-Mate",
+      "protocolId": "bluetrum_abmate",
+      "driverFamily": "BLUETRUM_ABMATE",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer",
+        "custom_eq",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#D8FF00"
+      }
+    },
+    {
+      "id": "noise_buds_vs104",
+      "brand": "Noise",
+      "modelName": "Noise Buds VS104",
+      "aliases": [
+        "Noise Buds VS104 Pro",
+        "Noise Buds VS104 Max"
+      ],
+      "series": "Buds",
+      "chipset": "Bluetrum AB-Mate",
+      "protocolId": "bluetrum_abmate",
+      "driverFamily": "BLUETRUM_ABMATE",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#D8FF00"
+      }
+    },
+    {
+      "id": "noise_buds_connect",
+      "brand": "Noise",
+      "modelName": "Noise Buds Connect",
+      "aliases": [
+        "Noise Buds Connect 2"
+      ],
+      "series": "Buds",
+      "chipset": "Bluetrum AB-Mate",
+      "protocolId": "bluetrum_abmate",
+      "driverFamily": "BLUETRUM_ABMATE",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "TWS_STEM_CASE",
+        "accentColor": "#D8FF00"
+      }
+    },
+    {
+      "id": "noise_pure_pods",
+      "brand": "Noise",
+      "modelName": "Noise Pure Pods",
+      "aliases": [],
+      "series": "Buds",
+      "chipset": "Bluetrum AB-Mate",
+      "protocolId": "bluetrum_abmate",
+      "driverFamily": "BLUETRUM_ABMATE",
+      "features": [
+        "equalizer",
+        "custom_eq",
+        "low_latency",
+        "find_my_buds"
+      ],
+      "ui": {
+        "formFactor": "OPEN_EAR",
+        "accentColor": "#D8FF00"
+      }
+    }
+  ]
+}

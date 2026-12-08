@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security & Hardware Safety Reports
+    url: https://github.com/nith-in7/open-buds/security/advisories/new
+    about: Please report WriteGuard bypasses, unsafe opcodes, or security issues privately here.

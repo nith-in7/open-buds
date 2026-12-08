@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Crisp stroked monochrome layer for Nothing OS / Material You themed launcher icons -->
+    <group
+        android:scaleX="0.64"
+        android:scaleY="0.64"
+        android:translateX="16.88"
+        android:translateY="18.16">
+        <!-- Open Case Lid -->
+        <path
+            android:pathData="M26,46 L26,32 C26,23 33,18 44,18 L72,18 C83,18 90,23 90,32 L90,46 Z"
+            android:strokeColor="#FF000000"
+            android:strokeLineJoin="round"
+            android:strokeWidth="3.4" />
+        <!-- Seated Left Bud -->
+        <group
+            android:pivotX="35"
+            android:pivotY="43"
+            android:rotation="-15">
+            <path
+                android:fillColor="#FF000000"
+                android:pathData="M35,37 A3.5,6 0 1,0 35,49 A3.5,6 0 1,0 35,37 Z" />
+        </group>
+        <path
+            android:pathData="M44,34.5 A8.5,8.5 0 1,0 44,51.5 A8.5,8.5 0 1,0 44,34.5 Z"
+            android:strokeColor="#FF000000"
+            android:strokeWidth="3.0" />
+        <!-- Seated Right Bud -->
+        <group
+            android:pivotX="81"
+            android:pivotY="43"
+            android:rotation="15">
+            <path
+                android:fillColor="#FF000000"
+                android:pathData="M81,37 A3.5,6 0 1,0 81,49 A3.5,6 0 1,0 81,37 Z" />
+        </group>
+        <path
+            android:pathData="M72,34.5 A8.5,8.5 0 1,0 72,51.5 A8.5,8.5 0 1,0 72,34.5 Z"
+            android:strokeColor="#FF000000"
+            android:strokeWidth="3.0" />
+        <!-- Case Base -->
+        <path
+            android:pathData="M22,48 L94,48 L94,74 C94,86 85,94 73,94 L43,94 C31,94 22,86 22,74 Z"
+            android:strokeColor="#FF000000"
+            android:strokeLineJoin="round"
+            android:strokeWidth="3.4" />
+        <!-- Hinge & Dual Vertical Slots -->
+        <path
+            android:pathData="M46,48 L70,48"
+            android:strokeColor="#FF000000"
+            android:strokeLineCap="round"
+            android:strokeWidth="3.0" />
+        <path
+            android:pathData="M43,56 A4,4 0 0,1 47,60 L47,74 A4,4 0 0,1 43,78 A4,4 0 0,1 39,74 L39,60 A4,4 0 0,1 43,56 Z"
+            android:strokeColor="#CC000000"
+            android:strokeWidth="2.2" />
+        <path
+            android:pathData="M73,56 A4,4 0 0,1 77,60 L77,74 A4,4 0 0,1 73,78 A4,4 0 0,1 69,74 L69,60 A4,4 0 0,1 73,56 Z"
+            android:strokeColor="#CC000000"
+            android:strokeWidth="2.2" />
+        <!-- Center Dot -->
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M58,62.0 A5.0,5.0 0 1,0 58,72.0 A5.0,5.0 0 1,0 58,62.0 Z" />
+    </group>
+</vector>

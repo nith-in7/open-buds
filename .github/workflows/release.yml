@@ -1,0 +1,90 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag name (e.g. v0.1.0)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build Signed GitHub APK & Play AAB
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Validate signing secrets and decode keystore
+        env:
+          RELEASE_KEYSTORE_BASE64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
+          RELEASE_STORE_PASSWORD: ${{ secrets.RELEASE_STORE_PASSWORD }}
+          RELEASE_KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
+          RELEASE_KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
+        run: |
+          if [ -z "$RELEASE_KEYSTORE_BASE64" ] || [ -z "$RELEASE_STORE_PASSWORD" ] || [ -z "$RELEASE_KEY_ALIAS" ] || [ -z "$RELEASE_KEY_PASSWORD" ]; then
+            echo "ERROR: Missing one or more signing secrets (RELEASE_KEYSTORE_BASE64, RELEASE_STORE_PASSWORD, RELEASE_KEY_ALIAS, RELEASE_KEY_PASSWORD)."
+            exit 1
+          fi
+          echo "$RELEASE_KEYSTORE_BASE64" | tr -d '\n\r' | base64 -d > "$RUNNER_TEMP/release.jks"
+
+      - name: Run tests, lint, and build signed GitHub APK + Play AAB
+        env:
+          RELEASE_KEYSTORE_PATH: ${{ runner.temp }}/release.jks
+          RELEASE_STORE_PASSWORD: ${{ secrets.RELEASE_STORE_PASSWORD }}
+          RELEASE_KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
+          RELEASE_KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
+        run: ./gradlew :protocol:test :app:testPlayDebugUnitTest :app:testGithubDebugUnitTest :app:lintPlayDebug :app:lintGithubDebug :app:assembleGithubRelease :app:bundlePlayRelease --no-daemon
+
+      - name: Verify play flavor has zero INTERNET permission
+        run: |
+          PLAY_MANIFEST="app/build/intermediates/merged_manifest/playRelease/processPlayReleaseMainManifest/AndroidManifest.xml"
+          if grep -q 'android.permission.INTERNET' "$PLAY_MANIFEST"; then
+            echo "ERROR: Play release merged manifest unexpectedly contains INTERNET permission"
+            exit 1
+          fi
+
+      - name: Stage release artifacts and SHA-256 checksums
+        env:
+          RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
+        run: |
+          mkdir -p dist-github dist-play
+          cp app/build/outputs/apk/github/release/app-github-release.apk "dist-github/OpenBuds-${RELEASE_TAG}.apk"
+          (cd dist-github && sha256sum "OpenBuds-${RELEASE_TAG}.apk" > "OpenBuds-${RELEASE_TAG}.apk.sha256")
+          cp app/build/outputs/bundle/playRelease/app-play-release.aab "dist-play/OpenBuds-${RELEASE_TAG}.aab"
+          if [ -f app/build/outputs/mapping/playRelease/mapping.txt ]; then
+            cp app/build/outputs/mapping/playRelease/mapping.txt "dist-play/OpenBuds-${RELEASE_TAG}-mapping.txt"
+          fi
+          (cd dist-play && sha256sum "OpenBuds-${RELEASE_TAG}.aab" > "OpenBuds-${RELEASE_TAG}.aab.sha256")
+
+      - name: Upload Play Console AAB & R8 mapping artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: play-console-${{ inputs.tag || github.ref_name }}
+          path: dist-play/
+          retention-days: 30
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ inputs.tag || github.ref_name }}
+          generate_release_notes: true
+          files: |
+            dist-github/OpenBuds-*.apk
+            dist-github/OpenBuds-*.apk.sha256

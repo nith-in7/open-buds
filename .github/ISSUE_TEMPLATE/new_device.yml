@@ -1,0 +1,60 @@
+name: New Device / Protocol Request
+description: Request support for a new earbud or headset model, or submit probe fingerprints
+title: "[Device]: "
+labels: ["device-support"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        To protect your privacy, **share only the 3-byte Bluetooth OUI** (e.g., `50:C2:75`), never your full MAC address.
+  - type: input
+    id: brand_model
+    attributes:
+      label: Brand & Exact Model Name
+      placeholder: "e.g., Anker Soundcore Liberty 4 NC"
+    validations:
+      required: true
+  - type: input
+    id: bt_name
+    attributes:
+      label: Exact Bluetooth Pairing Name
+      description: The exact name shown in Android Bluetooth Settings.
+      placeholder: "e.g., soundcore Liberty 4 NC"
+    validations:
+      required: true
+  - type: input
+    id: oui
+    attributes:
+      label: Bluetooth OUI (First 3 Bytes Only)
+      placeholder: "e.g., 50:C2:75"
+  - type: dropdown
+    id: form_factor
+    attributes:
+      label: Form Factor
+      options:
+        - TWS_STEM_CASE
+        - TWS_COMPACT
+        - NECKBAND
+        - OVER_EAR
+        - OPEN_EAR
+    validations:
+      required: true
+  - type: textarea
+    id: uuids
+    attributes:
+      label: SDP & BLE GATT UUIDs (from HeadsetProbe)
+      description: Connect your device in OpenBuds and paste the SDP / GATT UUIDs reported by HeadsetProbe.
+      placeholder: |
+        SDP UUIDs:
+        GATT Services:
+  - type: textarea
+    id: features
+    attributes:
+      label: Hardware Features Supported by the Device
+      description: e.g., ANC, Transparency, ANC Levels, 7-band EQ, In-Ear Detection, Spatial Audio, Touch Remapping, Dual Connection, Find My Buds.
+  - type: checkboxes
+    id: testing
+    attributes:
+      label: Hardware Testing
+      options:
+        - label: I own this device and can help test debug builds

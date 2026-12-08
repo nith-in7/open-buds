@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg_dark"
+    android:orientation="horizontal"
+    android:padding="12dp">
+
+    <!-- Left Studio Showcase Panel -->
+    <LinearLayout
+        android:id="@+id/widget_open_area"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginEnd="10dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/widget_stage_box"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@drawable/widget_surface_dark"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="4dp">
+
+            <ImageView
+                android:id="@+id/widget_hero_art"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="3D Hardware Stage"
+                android:scaleType="fitCenter" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="7dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/widget_status_dot"
+                android:layout_width="6dp"
+                android:layout_height="6dp"
+                android:src="@drawable/widget_dot_idle"
+                android:contentDescription="Status dot" />
+
+            <TextView
+                android:id="@+id/widget_device_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:fontFamily="@font/doto"
+                android:maxLines="1"
+                android:text="OPENBUDS"
+                android:textColor="#F4F4F6"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/widget_sub_info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="1dp"
+            android:ellipsize="end"
+            android:fontFamily="@font/ibm_plex_mono_regular"
+            android:maxLines="1"
+            android:text="STANDBY · TAP TO OPEN"
+            android:textColor="#9A9AA6"
+            android:textSize="9sp" />
+    </LinearLayout>
+
+    <!-- Right Telemetry & Acoustic Control Panel -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.12"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/widget_battery_panel"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@drawable/widget_surface_dark"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="8dp">
+
+            <!-- 3-Column TWS Battery Gauges -->
+            <LinearLayout
+                android:id="@+id/widget_split_battery_row"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/widget_pct_l"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/ibm_plex_mono_medium"
+                        android:text="--%"
+                        android:textColor="#F4F4F6"
+                        android:textSize="11sp" />
+
+                    <ImageView
+                        android:id="@+id/widget_gauge_l"
+                        android:layout_width="14dp"
+                        android:layout_height="0dp"
+                        android:layout_marginTop="3dp"
+                        android:layout_marginBottom="3dp"
+                        android:layout_weight="1"
+                        android:contentDescription="Left gauge"
+                        android:scaleType="fitXY" />
+
+                    <TextView
+                        android:id="@+id/widget_lbl_l"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/ibm_plex_mono_regular"
+                        android:text="L"
+                        android:textColor="#9A9AA6"
+                        android:textSize="9sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/widget_pct_c"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/ibm_plex_mono_medium"
+                        android:text="--%"
+                        android:textColor="#F4F4F6"
+                        android:textSize="11sp" />
+
+                    <ImageView
+                        android:id="@+id/widget_gauge_c"
+                        android:layout_width="14dp"
+                        android:layout_height="0dp"
+                        android:layout_marginTop="3dp"
+                        android:layout_marginBottom="3dp"
+                        android:layout_weight="1"
+                        android:contentDescription="Case gauge"
+                        android:scaleType="fitXY" />
+
+                    <TextView
+                        android:id="@+id/widget_lbl_c"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/ibm_plex_mono_regular"
+                        android:text="CASE"
+                        android:textColor="#9A9AA6"
+                        android:textSize="9sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/widget_pct_r"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/ibm_plex_mono_medium"
+                        android:text="--%"
+                        android:textColor="#F4F4F6"
+                        android:textSize="11sp" />
+
+                    <ImageView
+                        android:id="@+id/widget_gauge_r"
+                        android:layout_width="14dp"
+                        android:layout_height="0dp"
+                        android:layout_marginTop="3dp"
+                        android:layout_marginBottom="3dp"
+                        android:layout_weight="1"
+                        android:contentDescription="Right gauge"
+                        android:scaleType="fitXY" />
+
+                    <TextView
+                        android:id="@+id/widget_lbl_r"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/ibm_plex_mono_regular"
+                        android:text="R"
+                        android:textColor="#9A9AA6"
+                        android:textSize="9sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Single Headset / Neckband Battery Bar -->
+            <LinearLayout
+                android:id="@+id/widget_single_battery_box"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/widget_single_lbl"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/ibm_plex_mono_regular"
+                        android:text="BATTERY"
+                        android:textColor="#9A9AA6"
+                        android:textSize="9sp" />
+
+                    <TextView
+                        android:id="@+id/widget_single_pct"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/ibm_plex_mono_medium"
+                        android:text="--%"
+                        android:textColor="#F4F4F6"
+                        android:textSize="12sp" />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/widget_gauge_single"
+                    android:layout_width="match_parent"
+                    android:layout_height="12dp"
+                    android:layout_marginTop="6dp"
+                    android:contentDescription="Headset gauge"
+                    android:scaleType="fitXY" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- 3-Way Acoustic Mode Row -->
+        <LinearLayout
+            android:id="@+id/widget_anc_row"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/widget_btn_anc"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/widget_pill_dark"
+                android:fontFamily="@font/ibm_plex_mono_medium"
+                android:gravity="center"
+                android:paddingTop="6dp"
+                android:paddingBottom="6dp"
+                android:text="ANC"
+                android:textColor="#F4F4F6"
+                android:textSize="10sp" />
+
+            <TextView
+                android:id="@+id/widget_btn_trn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/widget_pill_dark"
+                android:fontFamily="@font/ibm_plex_mono_medium"
+                android:gravity="center"
+                android:paddingTop="6dp"
+                android:paddingBottom="6dp"
+                android:text="TRN"
+                android:textColor="#F4F4F6"
+                android:textSize="10sp" />
+
+            <TextView
+                android:id="@+id/widget_btn_off"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/widget_pill_dark"
+                android:fontFamily="@font/ibm_plex_mono_medium"
+                android:gravity="center"
+                android:paddingTop="6dp"
+                android:paddingBottom="6dp"
+                android:text="OFF"
+                android:textColor="#F4F4F6"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+        <!-- Capability Quick Actions Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/widget_btn_action1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/widget_pill_dark"
+                android:ellipsize="end"
+                android:fontFamily="@font/ibm_plex_mono_medium"
+                android:gravity="center"
+                android:maxLines="1"
+                android:paddingStart="6dp"
+                android:paddingTop="6dp"
+                android:paddingEnd="6dp"
+                android:paddingBottom="6dp"
+                android:text="SLEEP 15M"
+                android:textColor="#F4F4F6"
+                android:textSize="9sp" />
+
+            <TextView
+                android:id="@+id/widget_btn_action2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/widget_pill_dark"
+                android:ellipsize="end"
+                android:fontFamily="@font/ibm_plex_mono_medium"
+                android:gravity="center"
+                android:maxLines="1"
+                android:paddingStart="6dp"
+                android:paddingTop="6dp"
+                android:paddingEnd="6dp"
+                android:paddingBottom="6dp"
+                android:text="RING"
+                android:textColor="#F4F4F6"
+                android:textSize="9sp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

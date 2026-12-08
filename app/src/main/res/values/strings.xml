@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenBuds</string>
+    <string name="tile_anc_label">Noise Control</string>
+    <string name="widget_quick_pill_name">OpenBuds · Quick Pill (2×1)</string>
+    <string name="widget_quick_pill_desc">Compact battery, device badge, and one-tap noise control cycle.</string>
+    <string name="widget_hero_3d_name">OpenBuds · 3D Hardware Tile (2×2)</string>
+    <string name="widget_hero_3d_desc">Live 3D earbuds/neckband docking view with L/C/R battery and mode toggle.</string>
+    <string name="widget_deck_strip_name">OpenBuds · Control Deck (4×1)</string>
+    <string name="widget_deck_strip_desc">Horizontal battery, audio codec readout, and direct ANC / Transparency / Off bar.</string>
+    <string name="widget_cockpit_name">OpenBuds · Studio Cockpit (4×2)</string>
+    <string name="widget_cockpit_desc">Full dot-matrix 3D hardware dashboard with segmented gauges, ANC switcher, and quick controls.</string>
+</resources>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="180"
+    android:viewportHeight="180"
+    tools:ignore="VectorRaster">
+    <group
+        android:translateX="32"
+        android:translateY="34">
+    <!-- Open Case Lid -->
+    <path
+        android:fillColor="#26262B"
+        android:pathData="M26,46 L26,32 C26,23 33,18 44,18 L72,18 C83,18 90,23 90,32 L90,46 Z"
+        android:strokeColor="#E4E1E6"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.2" />
+    <!-- Inner Dashed Lid Line -->
+    <path
+        android:pathData="M41.00,24.00 L43.00,24.00 M46.00,24.00 L48.00,24.00 M51.00,24.00 L53.00,24.00 M56.00,24.00 L58.00,24.00 M61.00,24.00 L63.00,24.00 M66.00,24.00 L68.00,24.00 M71.00,24.00 L73.00,24.00 M76.00,24.06 L77.94,24.56 M80.48,26.17 L81.75,27.71 M82.86,30.50 L82.98,32.50 M82.24,35.41 L81.16,37.10 M78.85,39.01 L76.99,39.75 M74.00,40.00 L72.00,40.00 M69.00,40.00 L67.00,40.00 M64.00,40.00 L62.00,40.00 M59.00,40.00 L57.00,40.00 M54.00,40.00 L52.00,40.00 M49.00,40.00 L47.00,40.00 M44.00,40.00 L42.00,40.00 M39.01,39.75 L37.15,39.01 M34.84,37.10 L33.76,35.41 M33.02,32.50 L33.14,30.50 M34.25,27.71 L35.52,26.17 M38.06,24.56 L40.00,24.06"
+        android:strokeColor="#5F5E61"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.2" />
+    <!-- Seated Left Bud -->
+    <group
+        android:pivotX="35"
+        android:pivotY="43"
+        android:rotation="-15">
+        <path
+            android:fillColor="#E4E1E6"
+            android:pathData="M35,37 A3.5,6 0 1,0 35,49 A3.5,6 0 1,0 35,37 Z" />
+    </group>
+    <path
+        android:fillColor="#26262B"
+        android:pathData="M44,34.5 A8.5,8.5 0 1,0 44,51.5 A8.5,8.5 0 1,0 44,34.5 Z"
+        android:strokeColor="#E4E1E6"
+        android:strokeWidth="2" />
+    <!-- Seated Right Bud -->
+    <group
+        android:pivotX="81"
+        android:pivotY="43"
+        android:rotation="15">
+        <path
+            android:fillColor="#E4E1E6"
+            android:pathData="M81,37 A3.5,6 0 1,0 81,49 A3.5,6 0 1,0 81,37 Z" />
+    </group>
+    <path
+        android:fillColor="#26262B"
+        android:pathData="M72,34.5 A8.5,8.5 0 1,0 72,51.5 A8.5,8.5 0 1,0 72,34.5 Z"
+        android:strokeColor="#E4E1E6"
+        android:strokeWidth="2" />
+    <!-- Case Base -->
+    <path
+        android:fillColor="#1C1C20"
+        android:pathData="M22,48 L94,48 L94,74 C94,86 85,94 73,94 L43,94 C31,94 22,86 22,74 Z"
+        android:strokeColor="#E4E1E6"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.2" />
+    <path
+        android:pathData="M46,48 L70,48"
+        android:strokeColor="#5F5E61"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.5" />
+    <path
+        android:pathData="M43,56 A4,4 0 0,1 47,60 L47,74 A4,4 0 0,1 43,78 A4,4 0 0,1 39,74 L39,60 A4,4 0 0,1 43,56 Z"
+        android:strokeColor="#5F5E61"
+        android:strokeWidth="1.4" />
+    <path
+        android:pathData="M73,56 A4,4 0 0,1 77,60 L77,74 A4,4 0 0,1 73,78 A4,4 0 0,1 69,74 L69,60 A4,4 0 0,1 73,56 Z"
+        android:strokeColor="#5F5E61"
+        android:strokeWidth="1.4" />
+    <!-- Nothing Red LED -->
+    <path
+        android:fillColor="#D71920"
+        android:pathData="M58,62.8 A4.2,4.2 0 1,0 58,71.2 A4.2,4.2 0 1,0 58,62.8 Z" />
+    </group>
+</vector>

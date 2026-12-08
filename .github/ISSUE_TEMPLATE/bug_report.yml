@@ -1,0 +1,51 @@
+name: Bug Report
+description: Report a crash, connection drop, or incorrect earbud state in OpenBuds
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please check existing issues first. **Never post your full Bluetooth MAC address**—only share the first 3 bytes (OUI, e.g., `50:C2:75`) if needed.
+  - type: input
+    id: device_model
+    attributes:
+      label: Earbud / Headset Brand & Model
+      placeholder: "e.g., Nothing Ear (a), Sony WH-1000XM5, boAt Airdopes Supreme"
+    validations:
+      required: true
+  - type: input
+    id: android_info
+    attributes:
+      label: Phone Model & Android Version
+      placeholder: "e.g., Pixel 8, Android 15"
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: OpenBuds Version / Commit
+      placeholder: "e.g., 0.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Connect earbuds via Bluetooth
+        2. Open OpenBuds and tap...
+    validations:
+      required: true
+  - type: textarea
+    id: probe_output
+    attributes:
+      label: Protocol / HeadsetProbe Details (Optional)
+      description: Paste any detected SDP UUIDs, GATT service UUIDs, or driver name shown in the app (redact full MAC addresses).
