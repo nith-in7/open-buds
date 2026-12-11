@@ -12,7 +12,7 @@
 
 <br />
 
-[Why OpenBuds?](#why-openbuds) • [Screenshots](#screenshots) • [Features](#features) • [Supported Brands](#supported-brands--protocols) • [Install](#installation) • [Privacy & Safety](#privacy-safety--permissions) • [Contributing](#contributing)
+[Why OpenBuds?](#why-openbuds) • [Screenshots](#screenshots) • [Features](#features) • [Supported Brands](#supported-brands--protocols) • [Tested Hardware](#real-devices-tested) • [Install](#installation) • [Privacy & Safety](#privacy-safety--permissions) • [Contributing](#contributing)
 
 </div>
 
@@ -111,7 +111,7 @@ OpenBuds uses a modular, pure-Kotlin `ProtocolRegistry` plugin architecture. Onl
 | Brand(s) | Driver / Protocol | Transport | Key Capabilities |
 |---|---|---|---|
 | **Nothing / CMF** | `NothingDriver` | RFCOMM SPP | L/R/Case battery, ANC/Transparency/Adaptive, EQ presets & 3-band custom EQ, Low-Lag, In-Ear Detection, Find Buds |
-| **Jabra** | `JabraGnpDriver` & `JabraGaiaDriver` | RFCOMM SPP / GAIA v3 | PID model ID, ANC/HearThrough levels, 5-band Music EQ, Spatial Sound, In-Ear Detection, MyControls remapping |
+| **Jabra** | `JabraGnpDriver` & `JabraGaiaDriver` | RFCOMM SPP / GAIA v3 | PID model ID, ANC/HearThrough levels, 5-band Music EQ, Spatial Sound & Head Tracking, In-Ear Detection, MyControls remapping |
 | **OnePlus / OPPO / realme / DIZO** | `OnePlusDriver` (OPOv1) | RFCOMM SPP | Neckbands & TWS, split/single battery, ANC/Transparency, Sound Master EQ + custom EQ, Spatial Audio, Game Mode, Touch, Find Buds |
 | **boAt** | `BoatBesDriver` (BES TOTA v2) | RFCOMM SPP (AES-128-CBC) | L/R/Case battery, ANC/Ambient/Levels, 7-band EQ, Spatial Audio, 8-gesture Touch Map, In-Ear Detection, Beast Mode |
 | **Apple AirPods & Beats** | `AppleAapDriver` + `AppleContinuityParser` | BLE Continuity + AAP | Rootless L/R/Case battery & charging, Ear Detection, ANC/Transparency/Adaptive/Off |
@@ -123,6 +123,22 @@ OpenBuds uses a modular, pure-Kotlin `ProtocolRegistry` plugin architecture. Onl
 | **JBL** | `JblDriver` (Harman-AA) | BLE GATT (`0xAA` TLV) | Tour / Live / Tune / Wave battery, ANC/Ambient/TalkThru, Spatial Audio, Find My Buds |
 | **Noise / Bluetrum** | `BluetrumAbMateDriver` (AB-Mate) | RFCOMM SPP / BLE GATT | Battery, ANC/Transparency, 10-band EQ, Game Mode, In-Ear Detection, Spatial Audio, Find Buds |
 | **JieLi ODM Chipsets** | `JieliRcspDriver` | BLE GATT (`0xAE00`) | Allow-listed read-only battery & status transport |
+
+### Real Devices Tested
+
+The following physical headsets have been tested directly with OpenBuds on a **Nothing Phone (2a)** (`A142` / `PacmanIND`):
+
+| Device | Brand / Form Factor | Driver / Protocol | Verified On Hardware |
+|---|---|---|---|
+| **Jabra Elite 10** (`PID 11846`, FW `4.6.0`) | Jabra (TWS) | `JabraGnpDriver` (RFCOMM SPP + Fast Pair BLE) | L/R/Case battery & dock/charging state, ANC / HearThrough levels, 5-band custom Music EQ & presets, Spatial Sound & Head Tracking, In-Ear Detection, MyControls remapping, real-time sync with bud gestures & Jabra Sound+ |
+| **OnePlus Nord Buds 4 Pro** (`PID 066814`, FW `158`) | OnePlus (TWS) | `OnePlusDriver` (OPOv1 RFCOMM SPP) | L/R/Case battery & wear state, ANC (`HIGH` / `MID` / `LOW` / `ADAPTIVE`) & Transparency, EQ presets (`BALANCED` / `SERENADE` / `BASS`) + 10-band EQ (`31Hz–16kHz`), 8 touch gestures, Spatial Audio, Game Mode, In-Ear Detection |
+| **OnePlus Bullets Wireless Z3** | OnePlus (Neckband) | `OnePlusDriver` (OPOv1 RFCOMM SPP) | Connected Neckband detection, Neckband UI form factor, single battery, 3D Spatial Audio, Sound Master EQ + Custom EQ, Game Mode (hides unsupported TWS ANC / wear / case controls) |
+| **boAt Airdopes Supreme** (FW `0.0.4.2`) | boAt (TWS) | `BoatBesDriver` (BES TOTA v2 · RFCOMM SPP + AES-128-CBC) | `0x9F` BES handshake, L/R/Case battery (`0x04`), live L/R In-Ear Detection (`0x07`), Spatial Audio (`0x15`), 8-gesture Touch Map (`0x10` / `0x01`), 7-band EQ (`0x13`), Beast Mode (`0x1A`) |
+| **realme TechLife Buds T100** (`PID 060020`, FW `1.1.0.65`) | realme (TWS) | `OnePlusDriver` (OPOv1 RFCOMM SPP) | Split L/R battery (`N/A` case gating), Sound Master EQ presets, Game Mode, single-slot touch remapping (`0x8108` / `0x0401`), and `0x8100` hardware capability gating (hides unsupported ANC, Wear Detection, Dual Connection, Spatial Audio & BassWave) |
+| **CMF Buds** (FW `1.0.5.049`) | CMF by Nothing (TWS) | `NothingDriver` (RFCOMM SPP) | Device identification, battery telemetry polling, and `0xE002` real-time docking & in-ear placement state preservation |
+| **NOISE EARBUDS** (Bluetrum `0x0642`) | Noise (TWS) | Universal / `BluetrumAbMateDriver` (RFCOMM SPP) | Live HFP battery telemetry, Phone-side 5-band Pro EQ (`DynamicsProcessing`), Find My Earbuds locator tone, and safe hiding of unverified toggles when vendor TLVs aren't returned |
+
+> **Note:** Beyond the physical devices verified above, OpenBuds ships an offline catalog of **326 models across 17 brands** (`device_catalog.json`) backed by host JVM protocol tests and safe `WriteGuard` command allow-lists. If you test OpenBuds on another supported headset, feel free to report what works via GitHub Issues or a Pull Request!
 
 ---
 
