@@ -111,6 +111,8 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         app.connectionManager.refreshPairedDevices()
     }
 
+    fun refreshActiveState() = app.connectionManager.refreshActiveState()
+
     fun startNearbyScan() = app.connectionManager.startNearbyScan()
 
     fun stopNearbyScan() = app.connectionManager.stopNearbyScan()

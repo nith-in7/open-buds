@@ -204,6 +204,7 @@ class BluetrumAbMateDriver(
     private val ioLock = Any()
     private val framer = AbMateFramer()
     private var seq = 0
+    private var pollTick = 0
 
     private val eqPresets = listOf(
         EqPreset(0, "Normal"),
@@ -261,14 +262,18 @@ class BluetrumAbMateDriver(
 
     override fun onConnect(): List<ByteArray> = listOf(queryInfoPacket())
 
-    override fun onPoll(): List<ByteArray> = listOf(
-        AbMateCommands.buildPacket(
-            cmd = AbMateCommands.CMD_DEVICE_INFO_GET,
-            seq = nextSeq(),
-            payload = byteArrayOf(AbMateCommands.INFO_POWER.toByte(), 0x00),
-            appendCrc16 = useSppCrc,
-        ),
-    )
+    override fun onPoll(): List<ByteArray> {
+        val tick = synchronized(ioLock) { ++pollTick }
+        if (tick % 2 == 0) return listOf(queryInfoPacket())
+        return listOf(
+            AbMateCommands.buildPacket(
+                cmd = AbMateCommands.CMD_DEVICE_INFO_GET,
+                seq = nextSeq(),
+                payload = byteArrayOf(AbMateCommands.INFO_POWER.toByte(), 0x00),
+                appendCrc16 = useSppCrc,
+            ),
+        )
+    }
 
     override fun onBytesReceived(bytes: ByteArray): Boolean = synchronized(ioLock) {
         val before = _state.value

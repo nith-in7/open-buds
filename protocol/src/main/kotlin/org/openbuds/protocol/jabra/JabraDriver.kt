@@ -141,6 +141,7 @@ class JabraGnpDriver(
     private val ioLock = Any()
     private val parser = JabraGnpParser()
     private var seq = 1
+    private var pollTick = 0
     private var lastKnownLocalIsLeft: Boolean? = null
     private val pendingAmbienceSelectors = HashMap<Int, Int>()
     private val pendingButtonQueries = HashMap<Int, TouchGesture>()
@@ -255,10 +256,37 @@ class JabraGnpDriver(
         }
     }.filter { writeGuard.isAllowed(it) }.map { it.bytes() }
 
-    override fun onPoll(): List<ByteArray> =
-        listOf(read(JabraGnpCommands.MAIN_STATUS, JabraGnpCommands.STATUS_BATTERY))
-            .filter { writeGuard.isAllowed(it) }
-            .map { it.bytes() }
+    override fun onPoll(): List<ByteArray> = buildList {
+        val tick = synchronized(ioLock) { ++pollTick }
+        add(read(JabraGnpCommands.MAIN_STATUS, JabraGnpCommands.STATUS_BATTERY))
+        if (tick % 2 == 0) {
+            val caps = _state.value.capabilities
+            if (caps.hasAnc || caps.hasTransparency) {
+                add(read(JabraGnpCommands.MAIN_CONFIG, JabraGnpCommands.CONFIG_AMBIENCE, JabraGnpCommands.SEL_MODE))
+                if (caps.maxAncLevel > 0) {
+                    add(read(JabraGnpCommands.MAIN_CONFIG, JabraGnpCommands.CONFIG_AMBIENCE, JabraGnpCommands.SEL_ANC_LEVEL))
+                }
+                if (caps.maxTransparencyLevel > 0) {
+                    add(read(JabraGnpCommands.MAIN_CONFIG, JabraGnpCommands.CONFIG_AMBIENCE, JabraGnpCommands.SEL_HT_LEVEL))
+                }
+            }
+            val pollSpatial = synchronized(ioLock) {
+                !spatialWriteRejected &&
+                    caps.hasSpatialAudio &&
+                    pendingSpatialVerify == null &&
+                    pendingHeadTrackingVerify == null
+            }
+            if (pollSpatial) {
+                add(read(JabraGnpCommands.MAIN_CONFIG, JabraGnpCommands.CONFIG_SPATIAL))
+            }
+            if (caps.hasWearDetection) {
+                add(read(JabraGnpCommands.MAIN_CONFIG, JabraGnpCommands.CONFIG_AUTO_PAUSE, 0x00))
+            }
+        }
+        if (tick % 6 == 0 && _state.value.capabilities.hasHardwareEq) {
+            add(read(JabraGnpCommands.MAIN_CONFIG, JabraGnpCommands.CONFIG_EQ, 0x00))
+        }
+    }.filter { writeGuard.isAllowed(it) }.map { it.bytes() }
 
     override fun buildCommand(action: ProtocolAction): List<ByteArray> {
         val packets = when (action) {
@@ -472,18 +500,38 @@ class JabraGnpDriver(
             val body = pkt.body
             when ((pkt.main shl 8) or sub) {
                 (JabraGnpCommands.MAIN_DEVICE shl 8) or JabraGnpCommands.SUB_DEVICE_EVENT -> {
-                    if (body.size == 2 &&
-                        (body[0].toInt() and 0xFF) == JabraGnpCommands.DEVICE_EVENT_ERROR &&
-                        (body[1].toInt() and 0xFF) == JabraGnpCommands.CONFIG_SPATIAL
-                    ) {
-                        if (spatialMaskBytes != null || lastSpatialWriteWasPendingAck) {
-                            lastSpatialWriteWasPendingAck = false
-                            if (pendingSpatialVerify == null && pendingHeadTrackingVerify == null) {
-                                val refreshPkt = read(JabraGnpCommands.MAIN_CONFIG, JabraGnpCommands.CONFIG_SPATIAL)
-                                if (writeGuard.isAllowed(refreshPkt)) pendingTx += refreshPkt.bytes()
+                    if (body.size == 2 && (body[0].toInt() and 0xFF) == JabraGnpCommands.DEVICE_EVENT_ERROR) {
+                        when (body[1].toInt() and 0xFF) {
+                            JabraGnpCommands.CONFIG_SPATIAL -> {
+                                if (spatialMaskBytes != null || lastSpatialWriteWasPendingAck) {
+                                    lastSpatialWriteWasPendingAck = false
+                                    if (pendingSpatialVerify == null && pendingHeadTrackingVerify == null) {
+                                        val refreshPkt = read(JabraGnpCommands.MAIN_CONFIG, JabraGnpCommands.CONFIG_SPATIAL)
+                                        if (writeGuard.isAllowed(refreshPkt)) pendingTx += refreshPkt.bytes()
+                                    }
+                                } else {
+                                    changed = disableSpatialAudio() || changed
+                                }
                             }
-                        } else {
-                            changed = disableSpatialAudio() || changed
+                            JabraGnpCommands.CONFIG_AMBIENCE -> {
+                                listOf(
+                                    read(JabraGnpCommands.MAIN_CONFIG, JabraGnpCommands.CONFIG_AMBIENCE, JabraGnpCommands.SEL_MODE),
+                                    read(JabraGnpCommands.MAIN_CONFIG, JabraGnpCommands.CONFIG_AMBIENCE, JabraGnpCommands.SEL_ANC_LEVEL),
+                                    read(JabraGnpCommands.MAIN_CONFIG, JabraGnpCommands.CONFIG_AMBIENCE, JabraGnpCommands.SEL_HT_LEVEL),
+                                ).filter { writeGuard.isAllowed(it) }.forEach { pendingTx += it.bytes() }
+                            }
+                            JabraGnpCommands.CONFIG_EQ -> {
+                                val pktEq = read(JabraGnpCommands.MAIN_CONFIG, JabraGnpCommands.CONFIG_EQ, 0x00)
+                                if (writeGuard.isAllowed(pktEq)) pendingTx += pktEq.bytes()
+                            }
+                            JabraGnpCommands.CONFIG_AUTO_PAUSE -> {
+                                val pktAp = read(JabraGnpCommands.MAIN_CONFIG, JabraGnpCommands.CONFIG_AUTO_PAUSE, 0x00)
+                                if (writeGuard.isAllowed(pktAp)) pendingTx += pktAp.bytes()
+                            }
+                            JabraGnpCommands.CONFIG_ON_HEAD -> {
+                                val pktOh = read(JabraGnpCommands.MAIN_CONFIG, JabraGnpCommands.CONFIG_ON_HEAD, destination = JabraGnpCommands.DEST_DSP)
+                                if (writeGuard.isAllowed(pktOh)) pendingTx += pktOh.bytes()
+                            }
                         }
                     }
                 }
@@ -820,6 +868,7 @@ class JabraGaiaDriver(
 
     private val ioLock = Any()
     private val parser = JabraGaiaParser()
+    private var pollTick = 0
 
     private val writeGuard = WriteGuard<JabraGaiaPacket> { pkt ->
         if (!pkt.isCommand) return@WriteGuard false
@@ -855,10 +904,14 @@ class JabraGaiaDriver(
         JabraGaiaPacket.command(JabraGaiaPacket.VENDOR_JABRA, FEATURE_WEAR, 1),
     ).filter { writeGuard.isAllowed(it) }.map { it.bytes() }
 
-    override fun onPoll(): List<ByteArray> =
-        listOf(JabraGaiaPacket.command(JabraGaiaPacket.VENDOR_JABRA, FEATURE_BATTERY, 1))
-            .filter { writeGuard.isAllowed(it) }
-            .map { it.bytes() }
+    override fun onPoll(): List<ByteArray> = buildList {
+        val tick = synchronized(ioLock) { ++pollTick }
+        add(JabraGaiaPacket.command(JabraGaiaPacket.VENDOR_JABRA, FEATURE_BATTERY, 1))
+        if (tick % 2 == 0) {
+            add(JabraGaiaPacket.command(JabraGaiaPacket.VENDOR_JABRA, FEATURE_SOUND_MODES, 4))
+            add(JabraGaiaPacket.command(JabraGaiaPacket.VENDOR_JABRA, FEATURE_WEAR, 1))
+        }
+    }.filter { writeGuard.isAllowed(it) }.map { it.bytes() }
 
     override fun buildCommand(action: ProtocolAction): List<ByteArray> {
         val packets = when (action) {

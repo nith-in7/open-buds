@@ -266,6 +266,13 @@ class EarbudsConnectionManager(
         }
     }
 
+    /** Re-queries full hardware state on the active live link (e.g. when returning to the app). */
+    fun refreshActiveState() {
+        if (!_isDemoMode.value && activeDriver != null && transport != null) {
+            sendAction(ProtocolAction.RefreshAll)
+        }
+    }
+
     fun startNearbyScan() = nearbyScanner.startScan()
 
     fun stopNearbyScan() = nearbyScanner.stopScan()
@@ -530,7 +537,10 @@ class EarbudsConnectionManager(
                         val pollFrames = driver.onPoll()
                         if (pollFrames.isNotEmpty()) {
                             writeMutex.withLock {
-                                for (pkt in pollFrames) runCatching { link.write(pkt) }
+                                for ((idx, pkt) in pollFrames.withIndex()) {
+                                    runCatching { link.write(pkt) }
+                                    if (idx < pollFrames.lastIndex) delay(30)
+                                }
                             }
                         }
                     }

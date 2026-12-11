@@ -78,6 +78,7 @@ class BoatBesDriver(
     private var hostSeed: ByteArray? = null
     @Volatile
     private var aesKey: ByteArray? = null
+    private var pollTick = 0
     @Volatile
     private var handshakeComplete: Boolean = false
 
@@ -92,7 +93,23 @@ class BoatBesDriver(
 
     override fun onPoll(): List<ByteArray> {
         if (!handshakeComplete) return emptyList()
-        return buildBatteryQueries()
+        val tick = synchronized(ioLock) { ++pollTick }
+        if (tick % 2 != 0) return buildBatteryQueries()
+        return buildList {
+            addAll(buildBatteryQueries())
+            if (resolvedCapabilities.hasAnc || resolvedCapabilities.hasTransparency) {
+                encodeEncryptedCmd(CMD_ANC, byteArrayOf(0x01))?.let(::add)
+            }
+            if (resolvedCapabilities.hasLowLatency) {
+                encodeEncryptedCmd(CMD_LOW_LATENCY, byteArrayOf(0x00))?.let(::add)
+            }
+            if (resolvedCapabilities.hasWearDetection) {
+                encodeEncryptedCmd(CMD_IN_EAR, byteArrayOf(0x00))?.let(::add)
+            }
+            if (resolvedCapabilities.hasSpatialAudio) {
+                encodeEncryptedCmd(CMD_SPATIAL, byteArrayOf(0x01))?.let(::add)
+            }
+        }
     }
 
     override fun drainPendingTx(): List<ByteArray> = synchronized(ioLock) {

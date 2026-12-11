@@ -307,4 +307,39 @@ class JabraProtocolTest {
         assertFalse(nakDriver.state.value.capabilities.hasSpatialAudio)
         assertTrue(nakDriver.buildReadBack(ProtocolAction.SetSpatialAudio(false)).isEmpty())
     }
+
+    @Test
+    fun `GNP syncs external bud-gesture changes via 0D 4C notifications and periodic onPoll`() {
+        val driver = JabraGnpDriver("SANDY")
+        driver.onConnect()
+
+        // Unsolicited 0D/4C [04, BE] (manual bud gesture changed ANC/HearThrough) queues ambience read-backs
+        val ambienceEvt = JabraGnpPacket.of(
+            sequence = 0,
+            attribute = JabraGnpPacket.ATTR_EVENT,
+            main = JabraGnpCommands.MAIN_DEVICE,
+            JabraGnpCommands.SUB_DEVICE_EVENT,
+            JabraGnpCommands.DEVICE_EVENT_ERROR,
+            JabraGnpCommands.CONFIG_AMBIENCE,
+        ).bytes()
+        driver.onBytesReceived(ambienceEvt)
+        val pendingReads = JabraGnpParser().feed(driver.drainPendingTx().reduce { a, b -> a + b })
+        assertTrue(
+            pendingReads.any {
+                it.main == JabraGnpCommands.MAIN_CONFIG &&
+                    it.sub == JabraGnpCommands.CONFIG_AMBIENCE &&
+                    it.body.firstOrNull()?.toInt() == JabraGnpCommands.SEL_MODE
+            },
+        )
+
+        // Periodic onPoll(): tick 1 polls battery, tick 2 also polls ambience, spatial, and wear
+        val tick1 = JabraGnpParser().feed(driver.onPoll().reduce { a, b -> a + b })
+        assertEquals(1, tick1.size)
+        assertEquals(JabraGnpCommands.STATUS_BATTERY, tick1.single().sub)
+
+        val tick2 = JabraGnpParser().feed(driver.onPoll().reduce { a, b -> a + b })
+        assertTrue(tick2.any { it.main == JabraGnpCommands.MAIN_STATUS && it.sub == JabraGnpCommands.STATUS_BATTERY })
+        assertTrue(tick2.any { it.main == JabraGnpCommands.MAIN_CONFIG && it.sub == JabraGnpCommands.CONFIG_AMBIENCE })
+        assertTrue(tick2.any { it.main == JabraGnpCommands.MAIN_CONFIG && it.sub == JabraGnpCommands.CONFIG_SPATIAL })
+    }
 }

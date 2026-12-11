@@ -181,6 +181,7 @@ class MainActivity : ComponentActivity() {
         hasPermissionState.value = hasAllBtPermissions()
         if (checkConnectPermission()) {
             viewModel.refreshPaired()
+            viewModel.refreshActiveState()
         }
     }
 

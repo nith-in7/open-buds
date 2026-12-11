@@ -86,6 +86,7 @@ class OnePlusDriver(
     private val ioLock = Any()
     private val framer = OpoPacketFramer()
     private var seq = 1
+    private var pollTick = 0
     private var customPresetId = 0
     private var customPresetTag = byteArrayOf((-6).toByte(), 6.toByte())
     private var hasReceivedCustomEq = false
@@ -194,9 +195,42 @@ class OnePlusDriver(
         return frames
     }
 
-    override fun onPoll(): List<ByteArray> = listOf(
-        OpoCommands.buildPacket(OpoCommands.CMD_QUERY_BATTERY, 0xF0),
-    )
+    override fun onPoll(): List<ByteArray> = synchronized(ioLock) {
+        val tick = ++pollTick
+        buildList {
+            add(OpoCommands.buildPacket(OpoCommands.CMD_QUERY_BATTERY, 0xF0))
+            if (tick % 2 == 0 &&
+                pendingSpatialVerify == null &&
+                !pendingDualVerify &&
+                !pendingBassWaveVerify
+            ) {
+                add(
+                    OpoCommands.buildPacket(
+                        OpoCommands.CMD_QUERY_STATUS,
+                        nextSeq(),
+                        byteArrayOf(
+                            0x06,
+                            OpoCommands.FEAT_AUTO_PLAY_PAUSE.toByte(),
+                            OpoCommands.FEAT_GAME_MODE.toByte(),
+                            OpoCommands.FEAT_GAME_MODE_MAIN.toByte(),
+                            OpoCommands.FEAT_DUAL_DEVICE.toByte(),
+                            OpoCommands.FEAT_SPATIAL_SOUND.toByte(),
+                            OpoCommands.FEAT_BASSWAVE.toByte(),
+                        ),
+                    ),
+                )
+                if (_state.value.capabilities.hasAnc) {
+                    add(
+                        OpoCommands.buildPacket(
+                            OpoCommands.CMD_QUERY_ANC,
+                            nextSeq(),
+                            byteArrayOf(0x01, 0x01),
+                        ),
+                    )
+                }
+            }
+        }
+    }
 
     override fun onBytesReceived(bytes: ByteArray): Boolean = synchronized(ioLock) {
         val before = _state.value

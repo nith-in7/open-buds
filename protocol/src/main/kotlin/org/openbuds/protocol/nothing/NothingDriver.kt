@@ -89,6 +89,7 @@ class NothingDriver(
     private val parser = NothingParser()
     private val pendingTx = mutableListOf<ByteArray>()
     private var fsn = 0
+    private var pollTick = 0
     private var activationSent = false
 
     private val writeGuard = WriteGuard<NothingFrame> { frame ->
@@ -157,8 +158,19 @@ class NothingDriver(
         buildFrame(NothingCommands.GET_LOW_LAG),
     ).filter { writeGuard.isAllowed(it) }.map { it.bytes() }
 
-    override fun onPoll(): List<ByteArray> =
-        listOf(buildFrame(NothingCommands.GET_BATTERY)).filter { writeGuard.isAllowed(it) }.map { it.bytes() }
+    override fun onPoll(): List<ByteArray> = buildList {
+        val tick = synchronized(ioLock) { ++pollTick }
+        add(buildFrame(NothingCommands.GET_BATTERY))
+        if (tick % 2 == 0) {
+            val caps = _state.value.capabilities
+            if (caps.hasAnc || caps.hasTransparency) {
+                add(buildFrame(NothingCommands.GET_NOISE_MODE, byteArrayOf(0x03)))
+            }
+            if (caps.hasLowLatency) add(buildFrame(NothingCommands.GET_LOW_LAG))
+            if (caps.hasWearDetection) add(buildFrame(NothingCommands.GET_EXTRA_FEATURES))
+            if (caps.hasHardwareEq) add(buildFrame(NothingCommands.GET_EQ_MODE))
+        }
+    }.filter { writeGuard.isAllowed(it) }.map { it.bytes() }
 
     override fun buildCommand(action: ProtocolAction): List<ByteArray> {
         val frames = when (action) {
