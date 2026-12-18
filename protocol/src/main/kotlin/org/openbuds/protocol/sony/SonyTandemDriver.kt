@@ -10,7 +10,9 @@ import org.openbuds.protocol.BatteryUnit
 import org.openbuds.protocol.DeviceCapabilities
 import org.openbuds.protocol.EarbudDriver
 import org.openbuds.protocol.EarbudState
+import org.openbuds.protocol.EqBand
 import org.openbuds.protocol.EqPreset
+import kotlin.math.roundToInt
 import org.openbuds.protocol.NoiseMode
 import org.openbuds.protocol.ProtocolAction
 import org.openbuds.protocol.UiFormFactor
@@ -64,8 +66,19 @@ data class TandemPacket(val dataType: Int, val seq: Int, val payload: ByteArray)
 
 object SonyCommands {
     const val CONNECT_GET_PROTOCOL_INFO = 0x00
+    const val CONNECT_RET_PROTOCOL_INFO = 0x01
+    const val CONNECT_GET_CAPABILITY_INFO = 0x02
+    const val CONNECT_RET_CAPABILITY_INFO = 0x03
     const val CONNECT_GET_DEVICE_INFO = 0x04
     const val CONNECT_RET_DEVICE_INFO = 0x05
+    const val CONNECT_GET_SUPPORT_FUNCTION = 0x06
+    const val CONNECT_RET_SUPPORT_FUNCTION = 0x07
+    const val COMMON_GET_BATTERY_LEVEL = 0x10
+    const val COMMON_RET_BATTERY_LEVEL = 0x11
+    const val COMMON_NTFY_BATTERY_LEVEL = 0x13
+    const val POWER_GET_STATUS = 0x22
+    const val POWER_RET_STATUS = 0x23
+    const val POWER_NTFY_STATUS = 0x25
     const val POWER_GET_PARAM = 0x26
     const val POWER_RET_PARAM = 0x27
     const val POWER_NTFY_PARAM = 0x29
@@ -81,7 +94,11 @@ object SonyCommands {
     // Strictly excludes UPDT 0x30..0x3F and GET_TEST 0x0F
     val ALLOWED = setOf(
         CONNECT_GET_PROTOCOL_INFO,
+        CONNECT_GET_CAPABILITY_INFO,
         CONNECT_GET_DEVICE_INFO,
+        CONNECT_GET_SUPPORT_FUNCTION,
+        COMMON_GET_BATTERY_LEVEL,
+        POWER_GET_STATUS,
         POWER_GET_PARAM,
         EQ_GET_PARAM,
         EQ_SET_PARAM,
@@ -175,16 +192,26 @@ class SonyTandemDriver(
     private val framer = TandemFramer()
     private val pendingTx = mutableListOf<ByteArray>()
     private var seq = 0
+    private var ncAsmInquiredType: Int = 0x17
+    private var lastAsmId: Int = 0x00
+    private var eqInquiredType: Int = 0x00
+    private var clearBassRaw: Int = 0
+
+    private val sonyBandFreqs = listOf(400, 1000, 2500, 6300, 16000)
 
     private val presets = listOf(
         EqPreset(0x00, "Off"),
-        EqPreset(0x01, "Bright"),
-        EqPreset(0x02, "Excited"),
-        EqPreset(0x03, "Mellow"),
-        EqPreset(0x04, "Relaxed"),
-        EqPreset(0x05, "Vocal"),
-        EqPreset(0x06, "Treble Boost"),
-        EqPreset(0x07, "Bass Boost"),
+        EqPreset(0x10, "Bright"),
+        EqPreset(0x11, "Excited"),
+        EqPreset(0x12, "Mellow"),
+        EqPreset(0x13, "Relaxed"),
+        EqPreset(0x14, "Vocal"),
+        EqPreset(0x15, "Treble Boost"),
+        EqPreset(0x16, "Bass Boost"),
+        EqPreset(0x17, "Speech"),
+        EqPreset(0xA0, "Custom"),
+        EqPreset(0xA1, "Custom 1"),
+        EqPreset(0xA2, "Custom 2"),
     )
 
     private val _state = MutableStateFlow(
@@ -217,19 +244,22 @@ class SonyTandemDriver(
 
     override fun onConnect(): List<ByteArray> = listOf(
         SonyCommands.buildT1(nextSeq(), SonyCommands.CONNECT_GET_PROTOCOL_INFO, 0x00),
+        SonyCommands.buildT1(nextSeq(), SonyCommands.CONNECT_GET_CAPABILITY_INFO, 0x00),
+        SonyCommands.buildT1(nextSeq(), SonyCommands.CONNECT_GET_SUPPORT_FUNCTION, 0x00),
         SonyCommands.buildT1(nextSeq(), SonyCommands.CONNECT_GET_DEVICE_INFO, 0x01), // model name
         SonyCommands.buildT1(nextSeq(), SonyCommands.CONNECT_GET_DEVICE_INFO, 0x02), // firmware
-        SonyCommands.buildT1(nextSeq(), SonyCommands.POWER_GET_PARAM, 0x00), // single battery
-        SonyCommands.buildT1(nextSeq(), SonyCommands.POWER_GET_PARAM, 0x01), // L/R battery
-        SonyCommands.buildT1(nextSeq(), SonyCommands.POWER_GET_PARAM, 0x02), // Case battery
+        SonyCommands.buildT1(nextSeq(), SonyCommands.POWER_GET_STATUS, 0x00), // single battery (v2)
+        SonyCommands.buildT1(nextSeq(), SonyCommands.POWER_GET_STATUS, 0x01), // L/R battery (v2)
+        SonyCommands.buildT1(nextSeq(), SonyCommands.POWER_GET_STATUS, 0x02), // Case battery (v2)
+        SonyCommands.buildT1(nextSeq(), SonyCommands.POWER_GET_STATUS, 0x0A), // single battery w/ threshold (v2)
         SonyCommands.buildT1(nextSeq(), SonyCommands.NCASM_GET_PARAM, 0x17), // NC/ASM
         SonyCommands.buildT1(nextSeq(), SonyCommands.EQ_GET_PARAM, 0x00), // EQ preset
     )
 
     override fun onPoll(): List<ByteArray> = listOf(
-        SonyCommands.buildT1(nextSeq(), SonyCommands.POWER_GET_PARAM, 0x00),
-        SonyCommands.buildT1(nextSeq(), SonyCommands.POWER_GET_PARAM, 0x01),
-        SonyCommands.buildT1(nextSeq(), SonyCommands.POWER_GET_PARAM, 0x02),
+        SonyCommands.buildT1(nextSeq(), SonyCommands.POWER_GET_STATUS, 0x00),
+        SonyCommands.buildT1(nextSeq(), SonyCommands.POWER_GET_STATUS, 0x01),
+        SonyCommands.buildT1(nextSeq(), SonyCommands.POWER_GET_STATUS, 0x02),
     )
 
     override fun drainPendingTx(): List<ByteArray> = synchronized(ioLock) {
@@ -256,6 +286,27 @@ class SonyTandemDriver(
         val cmd = p[0].toInt() and 0xFF
         val type = p[1].toInt() and 0xFF
         when (cmd) {
+            SonyCommands.CONNECT_RET_SUPPORT_FUNCTION -> {
+                if (p.size >= 3) {
+                    val count = p[2].toInt() and 0xFF
+                    if (count > 0 && p.size >= 3 + count * 2) {
+                        val funcIds = (0 until count).map { i -> p[3 + i * 2].toInt() and 0xFF }.toSet()
+                        val hasAncFunc = funcIds.any { it in setOf(0x61, 0x62, 0x68, 0x69, 0x6A) }
+                        val hasAsmFunc = funcIds.any { it in setOf(0x62, 0x63, 0x69, 0x6A, 0x6B) }
+                        val hasEqFunc = funcIds.any { it in 0x50..0x53 }
+                        _state.update {
+                            it.copy(
+                                capabilities = it.capabilities.copy(
+                                    hasAnc = hasAncFunc,
+                                    hasTransparency = hasAsmFunc,
+                                    maxTransparencyLevel = if (hasAsmFunc) 20 else 0,
+                                    hasHardwareEq = hasEqFunc,
+                                ),
+                            )
+                        }
+                    }
+                }
+            }
             SonyCommands.CONNECT_RET_DEVICE_INFO -> {
                 if (p.size >= 3) {
                     val len = p[2].toInt() and 0xFF
@@ -266,9 +317,15 @@ class SonyTandemDriver(
                     }
                 }
             }
-            SonyCommands.POWER_RET_PARAM, SonyCommands.POWER_NTFY_PARAM -> {
+            SonyCommands.POWER_RET_STATUS,
+            SonyCommands.POWER_NTFY_STATUS,
+            SonyCommands.COMMON_RET_BATTERY_LEVEL,
+            SonyCommands.COMMON_NTFY_BATTERY_LEVEL,
+            SonyCommands.POWER_RET_PARAM,
+            SonyCommands.POWER_NTFY_PARAM,
+            -> {
                 when (type) {
-                    0x00 -> if (p.size >= 4) {
+                    0x00, 0x0A -> if (p.size >= 4) {
                         val lvl = (p[2].toInt() and 0xFF).takeIf { it in 0..100 }
                         val chg = lvl != null && (p[3].toInt() and 0xFF) == 1
                         _state.update { it.copy(battery = it.battery.copy(single = BatteryUnit(lvl, chg))) }
@@ -287,7 +344,21 @@ class SonyTandemDriver(
                             )
                         }
                     }
-                    0x02 -> if (p.size >= 4) {
+                    0x0B -> if (p.size >= 8) {
+                        val lLvl = (p[2].toInt() and 0xFF).takeIf { it in 0..100 }
+                        val lChg = lLvl != null && (p[3].toInt() and 0xFF) == 1
+                        val rLvl = (p[5].toInt() and 0xFF).takeIf { it in 0..100 }
+                        val rChg = rLvl != null && (p[6].toInt() and 0xFF) == 1
+                        _state.update {
+                            it.copy(
+                                battery = it.battery.copy(
+                                    left = BatteryUnit(lLvl, lChg),
+                                    right = BatteryUnit(rLvl, rChg),
+                                ),
+                            )
+                        }
+                    }
+                    0x02, 0x0C -> if (p.size >= 4) {
                         val cLvl = (p[2].toInt() and 0xFF).takeIf { it in 0..100 }
                         val cChg = cLvl != null && (p[3].toInt() and 0xFF) == 1
                         _state.update { it.copy(battery = it.battery.copy(case = BatteryUnit(cLvl, cChg))) }
@@ -295,7 +366,27 @@ class SonyTandemDriver(
                 }
             }
             SonyCommands.NCASM_RET_PARAM, SonyCommands.NCASM_NTFY_PARAM -> {
-                if (p.size >= 5) {
+                if (p.size >= 7 && type == 0x17) {
+                    // MDR v2 (0x17 NC_ON_OFF_AND_ASM_SEAMLESS):
+                    // [cmd, 0x17, valueChangeStatus(1=changed), ncAsmEffect(0=OFF,1=ON), ncAsmMode(0=ANC,1=ASM), asmId, asmLevel(1..20)]
+                    ncAsmInquiredType = type
+                    val enabled = (p[3].toInt() and 0xFF) != 0
+                    val ncAsmMode = p[4].toInt() and 0xFF
+                    lastAsmId = p[5].toInt() and 0xFF
+                    val parsedLevel = (p[6].toInt() and 0xFF).takeIf { it in 1..20 }
+                    val mode = when {
+                        !enabled -> NoiseMode.OFF
+                        ncAsmMode == 0 -> NoiseMode.ANC
+                        else -> NoiseMode.TRANSPARENCY
+                    }
+                    _state.update {
+                        it.copy(
+                            noiseMode = mode,
+                            transparencyLevel = parsedLevel ?: it.transparencyLevel,
+                        )
+                    }
+                } else if (p.size >= 5) {
+                    ncAsmInquiredType = type
                     val enabled = (p[2].toInt() and 0xFF) != 0
                     val ncAsm = p[3].toInt() and 0xFF
                     val mode = when {
@@ -308,8 +399,29 @@ class SonyTandemDriver(
             }
             SonyCommands.EQ_RET_PARAM, SonyCommands.EQ_NTFY_PARAM -> {
                 if (p.size >= 3) {
+                    eqInquiredType = type
                     val presetId = p[2].toInt() and 0xFF
-                    _state.update { it.copy(activeEqPresetId = presetId) }
+                    if (p.size >= 10 && (p[3].toInt() and 0xFF) == 6) {
+                        clearBassRaw = ((p[4].toInt() and 0xFF) - 10).coerceIn(-10, 10)
+                        val bands = sonyBandFreqs.mapIndexed { idx, freq ->
+                            EqBand(freq, ((p[5 + idx].toInt() and 0xFF) - 10).coerceIn(-10, 10).toFloat())
+                        }
+                        _state.update {
+                            it.copy(
+                                activeEqPresetId = presetId,
+                                customEqBands = bands,
+                                bassWaveEnabled = clearBassRaw != 0,
+                                bassWaveLevel = (clearBassRaw / 2).coerceIn(-5, 5),
+                                capabilities = it.capabilities.copy(
+                                    hasHardwareEq = true,
+                                    hasCustomHardwareEq = true,
+                                    hasBassWave = true,
+                                ),
+                            )
+                        }
+                    } else {
+                        _state.update { it.copy(activeEqPresetId = presetId) }
+                    }
                 }
             }
         }
@@ -324,18 +436,95 @@ class SonyTandemDriver(
                     transparencyLevel = if (action.mode == NoiseMode.TRANSPARENCY) asmLevel else it.transparencyLevel,
                 )
             }
-            val (onOff, ncAsm, asmLvl) = when (action.mode) {
-                NoiseMode.OFF -> Triple(0x00, 0x00, 0x00)
-                NoiseMode.ANC -> Triple(0x01, 0x00, 0x00)
+            val (effectOn, ncAsmMode, asmLvl) = when (action.mode) {
+                NoiseMode.OFF -> Triple(0x00, 0x00, asmLevel)
+                NoiseMode.ANC -> Triple(0x01, 0x00, asmLevel)
                 NoiseMode.TRANSPARENCY -> Triple(0x01, 0x01, asmLevel)
             }
             listOf(
-                SonyCommands.buildT1(nextSeq(), SonyCommands.NCASM_SET_PARAM, 0x17, onOff, ncAsm, 0x00, asmLvl),
+                SonyCommands.buildT1(
+                    nextSeq(),
+                    SonyCommands.NCASM_SET_PARAM,
+                    ncAsmInquiredType,
+                    0x01, // valueChangeStatus = CHANGED
+                    effectOn, // ncAsmTotalEffect: 0=OFF, 1=ON
+                    ncAsmMode, // ncAsmMode: 0=ANC, 1=TRANSPARENCY
+                    lastAsmId, // asmId: 0=NORMAL, 1=VOICE
+                    asmLvl,
+                ),
             )
         }
         is ProtocolAction.SetEqPreset -> {
             _state.update { it.copy(activeEqPresetId = action.presetId) }
-            listOf(SonyCommands.buildT1(nextSeq(), SonyCommands.EQ_SET_PARAM, 0x00, action.presetId, 0x00))
+            listOf(SonyCommands.buildT1(nextSeq(), SonyCommands.EQ_SET_PARAM, eqInquiredType, action.presetId, 0x00))
+        }
+        is ProtocolAction.SetCustomEq -> {
+            val currentPreset = _state.value.activeEqPresetId ?: 0x00
+            val padded = List(5) { idx -> (action.gainsDb.getOrNull(idx) ?: 0f).roundToInt().coerceIn(-10, 10) }
+            val allZero = padded.all { it == 0 } && clearBassRaw == 0
+            val targetPreset = when {
+                currentPreset == 0x00 && allZero -> 0x00
+                currentPreset in setOf(0xA0, 0xA1, 0xA2) -> currentPreset
+                else -> 0xA0 // Custom
+            }
+            val bands = sonyBandFreqs.mapIndexed { idx, freq -> EqBand(freq, padded[idx].toFloat()) }
+            _state.update { it.copy(activeEqPresetId = targetPreset, customEqBands = bands) }
+            if (targetPreset == 0x00) {
+                listOf(SonyCommands.buildT1(nextSeq(), SonyCommands.EQ_SET_PARAM, eqInquiredType, 0x00, 0x00))
+            } else {
+                listOf(
+                    SonyCommands.buildT1(
+                        nextSeq(),
+                        SonyCommands.EQ_SET_PARAM,
+                        eqInquiredType,
+                        targetPreset,
+                        0x06,
+                        (clearBassRaw + 10).coerceIn(0, 20),
+                        (padded[0] + 10).coerceIn(0, 20),
+                        (padded[1] + 10).coerceIn(0, 20),
+                        (padded[2] + 10).coerceIn(0, 20),
+                        (padded[3] + 10).coerceIn(0, 20),
+                        (padded[4] + 10).coerceIn(0, 20),
+                    ),
+                )
+            }
+        }
+        is ProtocolAction.SetBassWave -> {
+            val nextEnabled = action.enabled ?: true
+            val nextUiLevel = when {
+                !nextEnabled -> 0
+                action.level != null -> action.level.coerceIn(-5, 5)
+                _state.value.bassWaveLevel != 0 -> _state.value.bassWaveLevel
+                else -> 2 // sensible default (+4 Sony Clear Bass) when toggling on from 0
+            }
+            clearBassRaw = if (nextEnabled) (nextUiLevel * 2).coerceIn(-10, 10) else 0
+            val currentPreset = _state.value.activeEqPresetId ?: 0x00
+            val targetPreset = if (currentPreset in setOf(0xA0, 0xA1, 0xA2)) currentPreset else 0xA0
+            val currentBands = List(5) { idx ->
+                (_state.value.customEqBands.getOrNull(idx)?.gainDb ?: 0f).roundToInt().coerceIn(-10, 10)
+            }
+            _state.update {
+                it.copy(
+                    activeEqPresetId = targetPreset,
+                    bassWaveEnabled = nextEnabled,
+                    bassWaveLevel = nextUiLevel,
+                )
+            }
+            listOf(
+                SonyCommands.buildT1(
+                    nextSeq(),
+                    SonyCommands.EQ_SET_PARAM,
+                    eqInquiredType,
+                    targetPreset,
+                    0x06,
+                    (clearBassRaw + 10).coerceIn(0, 20),
+                    (currentBands[0] + 10).coerceIn(0, 20),
+                    (currentBands[1] + 10).coerceIn(0, 20),
+                    (currentBands[2] + 10).coerceIn(0, 20),
+                    (currentBands[3] + 10).coerceIn(0, 20),
+                    (currentBands[4] + 10).coerceIn(0, 20),
+                ),
+            )
         }
         ProtocolAction.RefreshBattery, ProtocolAction.RefreshAll -> onPoll()
         else -> emptyList()

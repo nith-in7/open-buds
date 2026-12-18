@@ -63,6 +63,118 @@ class MultiBrandDriversTest {
     }
 
     @Test
+    fun `sony tandem driver parses MDR v2 NCASM transparency level, battery status, and builds 7-byte NCASM_SET`() {
+        val driver = SonyTandemDriver("WH-CH720N")
+
+        // Single battery status (0x23 0x00 lvl chg)
+        val battStatus = TandemPacket(
+            TandemPacket.TYPE_MDR_T1,
+            seq = 0,
+            payload = byteArrayOf(SonyCommands.POWER_RET_STATUS.toByte(), 0x00, 30, 0x00),
+        ).encode()
+        assertTrue(driver.onBytesReceived(battStatus))
+        assertEquals(30, driver.state.value.battery.single.percent)
+
+        // Live WH-CH720N NCASM_RET_PARAM: 67 17 01 01 00 00 14 -> ANC ON (stored asmLevel=20)
+        val ncAsmAnc = TandemPacket(
+            TandemPacket.TYPE_MDR_T1,
+            seq = 1,
+            payload = byteArrayOf(SonyCommands.NCASM_RET_PARAM.toByte(), 0x17, 0x01, 0x01, 0x00, 0x00, 0x14),
+        ).encode()
+        assertTrue(driver.onBytesReceived(ncAsmAnc))
+        assertEquals(NoiseMode.ANC, driver.state.value.noiseMode)
+        assertEquals(20, driver.state.value.transparencyLevel)
+
+        // MDR v2 TRANSPARENCY level 12: 67 17 01 01 01 00 0c
+        val ncAsmTrans = TandemPacket(
+            TandemPacket.TYPE_MDR_T1,
+            seq = 0,
+            payload = byteArrayOf(SonyCommands.NCASM_RET_PARAM.toByte(), 0x17, 0x01, 0x01, 0x01, 0x00, 0x0C),
+        ).encode()
+        assertTrue(driver.onBytesReceived(ncAsmTrans))
+        assertEquals(NoiseMode.TRANSPARENCY, driver.state.value.noiseMode)
+        assertEquals(12, driver.state.value.transparencyLevel)
+
+        // Verify NCASM_SET_PARAM encodes all 7 payload bytes (cmd + 6 args)
+        val setOff = driver.buildCommand(ProtocolAction.SetNoiseMode(NoiseMode.OFF))
+        assertEquals(1, setOff.size)
+        val decodedOff = org.openbuds.protocol.sony.TandemFramer().feed(setOff.first()).single()
+        assertEquals(7, decodedOff.payload.size)
+        assertEquals(SonyCommands.NCASM_SET_PARAM, decodedOff.payload[0].toInt() and 0xFF)
+        assertEquals(0x17, decodedOff.payload[1].toInt() and 0xFF)
+        assertEquals(0x01, decodedOff.payload[2].toInt() and 0xFF) // valueChangeStatus = CHANGED
+        assertEquals(0x00, decodedOff.payload[3].toInt() and 0xFF) // effect = OFF
+
+        val setTrans = driver.buildCommand(ProtocolAction.SetNoiseMode(NoiseMode.TRANSPARENCY, level = 15))
+        val decodedTrans = org.openbuds.protocol.sony.TandemFramer().feed(setTrans.first()).single()
+        assertEquals(0x01, decodedTrans.payload[2].toInt() and 0xFF) // valueChangeStatus = CHANGED
+        assertEquals(0x01, decodedTrans.payload[3].toInt() and 0xFF) // effect = ON
+        assertEquals(0x01, decodedTrans.payload[4].toInt() and 0xFF) // mode = TRANSPARENCY
+        assertEquals(15, decodedTrans.payload[6].toInt() and 0xFF) // asmLevel = 15
+
+        // Verify Bass Boost preset uses Sony MDR ID 0x16
+        val bassPreset = driver.state.value.eqPresets.first { it.name == "Bass Boost" }
+        assertEquals(0x16, bassPreset.id)
+        val setEq = driver.buildCommand(ProtocolAction.SetEqPreset(bassPreset.id))
+        val decodedEq = org.openbuds.protocol.sony.TandemFramer().feed(setEq.first()).single()
+        assertEquals(SonyCommands.EQ_SET_PARAM, decodedEq.payload[0].toInt() and 0xFF)
+        assertEquals(0x16, decodedEq.payload[2].toInt() and 0xFF)
+
+        // Live 6-band EQ_RET_PARAM (Bass Boost: Clear Bass +7, 5 bands flat) enables custom EQ & Clear Bass
+        val eqRet = TandemPacket(
+            TandemPacket.TYPE_MDR_T1,
+            seq = 0,
+            payload = byteArrayOf(
+                SonyCommands.EQ_RET_PARAM.toByte(),
+                0x00,
+                0x16,
+                0x06,
+                0x11, // Clear Bass = +7
+                0x0A, 0x0C, 0x0A, 0x08, 0x0A, // 0, +2, 0, -2, 0
+            ),
+        ).encode()
+        assertTrue(driver.onBytesReceived(eqRet))
+        assertTrue(driver.state.value.capabilities.hasCustomHardwareEq)
+        assertTrue(driver.state.value.capabilities.hasBassWave)
+        assertTrue(driver.state.value.bassWaveEnabled)
+        assertEquals(3, driver.state.value.bassWaveLevel) // +7 / 2 = +3
+        assertEquals(listOf(0f, 2f, 0f, -2f, 0f), driver.state.value.customEqBands.map { it.gainDb })
+
+        // Custom 5-band EQ write encodes 0xA0 (Custom) + 6 bands (+10 biased)
+        val setCustom = driver.buildCommand(ProtocolAction.SetCustomEq(listOf(3f, 1f, 0f, -1f, 2f)))
+        val decodedCustom = org.openbuds.protocol.sony.TandemFramer().feed(setCustom.first()).single()
+        assertEquals(10, decodedCustom.payload.size)
+        assertEquals(0xA0, decodedCustom.payload[2].toInt() and 0xFF)
+        assertEquals(6, decodedCustom.payload[3].toInt() and 0xFF)
+        assertEquals(13, decodedCustom.payload[5].toInt() and 0xFF) // +3 + 10
+        assertEquals(12, decodedCustom.payload[9].toInt() and 0xFF) // +2 + 10
+
+        // Clear Bass write updates byte 4 (+10 biased) while keeping bands
+        val setBass = driver.buildCommand(ProtocolAction.SetBassWave(enabled = true, level = 4))
+        val decodedBass = org.openbuds.protocol.sony.TandemFramer().feed(setBass.first()).single()
+        assertEquals(18, decodedBass.payload[4].toInt() and 0xFF) // (4*2) + 10 = 18
+
+        // CONNECT_RET_SUPPORT_FUNCTION (0x07) disables ANC/Transparency on EQ-only models (e.g. WH-CH520)
+        val eqOnly = SonyTandemDriver("WH-CH520")
+        val supportEqOnly = TandemPacket(
+            TandemPacket.TYPE_MDR_T1,
+            seq = 0,
+            payload = byteArrayOf(
+                SonyCommands.CONNECT_RET_SUPPORT_FUNCTION.toByte(),
+                0x00,
+                0x02, // 2 functions: Battery (0x10) + Preset EQ (0x50)
+                0x10, 0xFF.toByte(),
+                0x50, 0x09,
+            ),
+        ).encode()
+        assertTrue(eqOnly.onBytesReceived(supportEqOnly))
+        assertEquals(false, eqOnly.state.value.capabilities.hasAnc)
+        assertEquals(false, eqOnly.state.value.capabilities.hasTransparency)
+        assertEquals(0, eqOnly.state.value.capabilities.maxTransparencyLevel)
+        assertTrue(eqOnly.state.value.capabilities.hasHardwareEq)
+    }
+
+    @Test
     fun `bose bmap driver parses battery and ANC mode and enforces WriteGuard`() {
         val driver = BoseBmapDriver("Bose QC Ultra Headphones")
         val batt = BmapFrame(BoseCommands.BLK_STATUS, BoseCommands.FN_BATTERY, BoseCommands.OP_STATUS, byteArrayOf(75)).encode()

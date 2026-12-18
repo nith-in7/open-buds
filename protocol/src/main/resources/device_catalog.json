@@ -6370,6 +6370,167 @@
       }
     },
     {
+      "id": "wh_1000xm6",
+      "brand": "Sony",
+      "modelName": "WH-1000XM6",
+      "aliases": [
+        "Sony WH-1000XM6"
+      ],
+      "series": "Sony",
+      "chipset": "sony_tandem",
+      "protocolId": "sony_tandem",
+      "driverFamily": "SONY_TANDEM",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#D8A25E"
+      }
+    },
+    {
+      "id": "wh_ch520",
+      "brand": "Sony",
+      "modelName": "WH-CH520",
+      "aliases": [
+        "Sony WH-CH520"
+      ],
+      "series": "Sony",
+      "chipset": "sony_tandem",
+      "protocolId": "sony_tandem",
+      "driverFamily": "SONY_TANDEM",
+      "features": [
+        "equalizer"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#D8A25E"
+      }
+    },
+    {
+      "id": "wh_xb910n",
+      "brand": "Sony",
+      "modelName": "WH-XB910N",
+      "aliases": [
+        "Sony WH-XB910N"
+      ],
+      "series": "Sony",
+      "chipset": "sony_tandem",
+      "protocolId": "sony_tandem",
+      "driverFamily": "SONY_TANDEM",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer"
+      ],
+      "ui": {
+        "formFactor": "OVER_EAR",
+        "accentColor": "#D8A25E"
+      }
+    },
+    {
+      "id": "wf_1000xm3",
+      "brand": "Sony",
+      "modelName": "WF-1000XM3",
+      "aliases": [
+        "Sony WF-1000XM3"
+      ],
+      "series": "Sony",
+      "chipset": "sony_tandem",
+      "protocolId": "sony_tandem",
+      "driverFamily": "SONY_TANDEM",
+      "features": [
+        "anc",
+        "ambient",
+        "equalizer"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#D8A25E"
+      }
+    },
+    {
+      "id": "wf_c500",
+      "brand": "Sony",
+      "modelName": "WF-C500",
+      "aliases": [
+        "Sony WF-C500"
+      ],
+      "series": "Sony",
+      "chipset": "sony_tandem",
+      "protocolId": "sony_tandem",
+      "driverFamily": "SONY_TANDEM",
+      "features": [
+        "equalizer"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#D8A25E"
+      }
+    },
+    {
+      "id": "wf_c510",
+      "brand": "Sony",
+      "modelName": "WF-C510",
+      "aliases": [
+        "Sony WF-C510"
+      ],
+      "series": "Sony",
+      "chipset": "sony_tandem",
+      "protocolId": "sony_tandem",
+      "driverFamily": "SONY_TANDEM",
+      "features": [
+        "ambient",
+        "equalizer"
+      ],
+      "ui": {
+        "formFactor": "TWS_COMPACT",
+        "accentColor": "#D8A25E"
+      }
+    },
+    {
+      "id": "linkbuds_open",
+      "brand": "Sony",
+      "modelName": "LinkBuds Open",
+      "aliases": [
+        "WF-L910",
+        "LinkBuds",
+        "WF-L900"
+      ],
+      "series": "Sony",
+      "chipset": "sony_tandem",
+      "protocolId": "sony_tandem",
+      "driverFamily": "SONY_TANDEM",
+      "features": [
+        "equalizer"
+      ],
+      "ui": {
+        "formFactor": "OPEN_EAR",
+        "accentColor": "#D8A25E"
+      }
+    },
+    {
+      "id": "wi_c100",
+      "brand": "Sony",
+      "modelName": "WI-C100",
+      "aliases": [
+        "Sony WI-C100"
+      ],
+      "series": "Sony",
+      "chipset": "sony_tandem",
+      "protocolId": "sony_tandem",
+      "driverFamily": "SONY_TANDEM",
+      "features": [
+        "equalizer"
+      ],
+      "ui": {
+        "formFactor": "NECKBAND",
+        "accentColor": "#D8A25E"
+      }
+    },
+    {
       "id": "bose_quietcomfort_ultra_headphones",
       "brand": "Bose",
       "modelName": "Bose QuietComfort Ultra Headphones",
